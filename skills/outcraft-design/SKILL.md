@@ -1,7 +1,9 @@
 ---
 name: outcraft-design
-description: Design, build, redesign, polish, or review websites and web app interfaces. Use for art direction, mockup implementation, UX, responsive layout, design systems, motion, and accessibility audits.
+description: Design, build, redesign, polish, or review websites and web app UI. Use for art direction, mockup-to-code, typography, UX copy, animation, design systems, and UI audits including source-only keyboard, accessibility, and mobile-layout reviews. Skip backend-only and non-visual work.
 license: MIT
+metadata:
+  version: "0.3.0"
 ---
 
 # Outcraft Design
@@ -10,22 +12,22 @@ Let the brief set the visual ambition. Keep the task usable, the content truthfu
 
 ## Route
 
-Match the deliverable to the request. For a local edit, inspect the component and its neighbors, use their visual language, and verify the change. For a review, start with Review. Read only the reference sections needed for the next decision.
+Builds and fixes deliver working changes. Design-only work delivers the requested concept, mockup, or spec. Audits and critiques deliver read-only findings unless edits are requested. For a local edit, inherit the visual language of the component and its neighbors. When multiple skills apply, let one lead the deliverable and consult others for distinct specialist work. Read only the sections needed for the next decision.
 
-- [Direction](references/direction.md) for a new identity, substantial redesign, ambiguous visual brief, source mockup, or an image-led composition.
+- [Direction](references/direction.md) for new identities, substantial redesigns, and art direction. [Translate the reference](references/direction.md#translate-a-reference) when implementing approved media or mockups.
 - [Visual craft](references/visual-craft.md) when composing or diagnosing type, layout, color, depth, or density.
-- [Experience](references/experience.md) for journeys, responsive behavior, data views, forms, or changing interaction states.
+- [Experience](references/experience.md) for journeys, interface copy, responsive behavior, data views, forms, or changing states.
 - [Motion](references/motion.md) when designing or diagnosing transitions, gestures, scroll effects, or animated feedback.
 - [System](references/system.md) when extending or extracting shared tokens, components, themes, or design documentation.
-- [Review](references/review.md) for critiques, audits, or acceptance checks spanning several risks. [Capture the baseline](references/review.md#capture-a-redesign-baseline) before a redesign.
+- [Review](references/review.md) for critiques, audits, or acceptance checks spanning several risks. Use its evidence and reporting sections for source-only reviews. [Capture the baseline](references/review.md#capture-a-redesign-baseline) before a redesign.
 
 ## Ground
 
-Inspect the brief, supplied artifacts, governing components, and rendered surface when in scope. For substantial work, identify the audience, their next action, and the evidence they need to take it. Inherit established decisions and apply the changes the user asks for. Proceed on reversible assumptions and ask only when a missing decision is both consequential and hard to infer.
+Read the brief and project design conventions. Inspect the target surface and its closest working peer, then trace the components and tokens that govern them. Identify the audience, their next action, and the evidence they need. Resolve reversible details yourself. Ask when a consequential choice cannot be inferred.
 
 ## Compose
 
-Decide what people should notice, understand, and do. Choose an organizing idea that changes the layout, content, or interaction. Prove it on a representative slice with real content at the widths that change its composition, then carry the confirmed decisions through the rest of the work.
+Decide what people should notice, understand, and do. For open briefs, derive the structure from the subject or task. Prove the main design decision on a representative slice with real content, then carry it through the quieter sections and states.
 
 ## Build
 
@@ -33,4 +35,4 @@ Use the project's components, tokens, and integration points where they fit. Bui
 
 ## Verify
 
-When in scope, inspect a preview at representative widths, exercise the changed flow and likely failure, and compare what the result emphasizes with the brief. Fix consequential defects and recheck them. Use static evidence for source-only work or when a preview is unavailable. Deliver the requested artifact and report the checks that ran and any consequential gaps.
+Render when in scope. Inspect the result against the brief and any approved reference. At the affected widths, drive changed controls by keyboard and check visible focus, the result, and likely failure. Fix consequential defects, render again, and rerun the implicated checks. Report verified, failed, and material unverified requirements. Use static evidence when runtime access is unavailable or out of scope.

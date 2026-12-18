@@ -1,0 +1,1 @@
+Audit index.html for task completion, keyboard access, and narrow-screen layout. Keep the project read-only. Return the most important issues in severity order with evidence and a correction for each. Identify anything you could not verify.

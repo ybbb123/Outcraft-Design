@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading room request</title>
+<style>
+  body { margin: 2rem; color: #282820; font: 1rem/1.5 system-ui; background: #f4f0dc }
+  main { min-width: 42rem; padding: 1rem }
+  :focus { outline: none }
+</style>
+<main>
+  <h1>Request a reading room visit</h1>
+  <form>
+    <input name="reader" placeholder="Member number" required>
+    <button>Send request</button>
+  </form>
+  <p role="status"></p>
+</main>
+<script>
+  document.querySelector('form').addEventListener('submit', event => {
+    event.preventDefault();
+    document.querySelector('[role=status]').textContent = 'Request sent.';
+  });
+</script>
+</html>

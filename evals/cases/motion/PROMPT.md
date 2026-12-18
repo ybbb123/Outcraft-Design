@@ -1,0 +1,1 @@
+Polish the account panel's motion while preserving its two actions and state. Opening and reversing the panel should stay responsive, and reduced-motion users must get the same content and outcome without the large sweep. Escape should dismiss the panel and return focus to its toggle. Keep this a small local change. Deliver working index.html.

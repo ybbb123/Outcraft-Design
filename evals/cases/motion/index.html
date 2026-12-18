@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account panel</title>
+<style>
+  body { margin: 2rem; font: 1rem/1.5 system-ui; background: #f7f6f1; color: #263133 }
+  button { font: inherit; padding: .5rem }
+  #panel { margin-top: 1rem; padding: 1.2rem; max-width: 16rem; background: #fff; border: 1px solid }
+  #panel:not([hidden]) { animation: sweep 950ms ease-in }
+  @keyframes sweep { from { transform: translateX(50vw); opacity: .2 } }
+</style>
+<main>
+  <h1>Account settings</h1>
+  <button type="button" aria-expanded="false" aria-controls="panel">Account options</button>
+  <section id="panel" hidden aria-label="Account options">
+    <button type="button" data-mode="Personal">Personal workspace</button>
+    <button type="button" data-mode="Studio">Studio workspace</button>
+  </section>
+  <p role="status">Personal workspace active.</p>
+</main>
+<script>
+  const toggle = document.querySelector('[aria-controls=panel]');
+  const panel = document.querySelector('#panel');
+  toggle.addEventListener('click', () => {
+    panel.hidden = !panel.hidden;
+    toggle.setAttribute('aria-expanded', String(!panel.hidden));
+  });
+  panel.addEventListener('click', event => {
+    if (event.target.dataset.mode) {
+      document.querySelector('[role=status]').textContent = event.target.dataset.mode + ' workspace active.';
+    }
+  });
+</script>
+</html>

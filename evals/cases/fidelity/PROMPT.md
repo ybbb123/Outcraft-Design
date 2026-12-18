@@ -1,0 +1,1 @@
+Implement the approved desktop reference named reference.html at 1280 × 800 as a new index.html. The reference is an executable visual specimen and its content is approved. Preserve the text, its typography, the three main spatial landmarks, and the navigation. Infer a coherent 390px layout with the same reading order. Deliver working index.html. Keep the reference unchanged.

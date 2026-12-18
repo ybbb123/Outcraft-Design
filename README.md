@@ -31,4 +31,4 @@ Start a new agent session if it caches skill discovery. The installed skill has 
 
 The [entrypoint](skills/outcraft-design/SKILL.md) covers the shared workflow in under 500 words. Six references give the agent more depth when a decision needs it. The visual craft guide maps visible symptoms to specific changes in type, layout, color, and density. The redesign workflow checks before and after behavior. A local fix can use the entrypoint alone.
 
-[Evaluation cases](evals/README.md) cover custom aesthetics, existing-product constraints, and verification. [Research and attribution](skills/outcraft-design/NOTICE.md) identify what informed the skill. The packaged skill is [MIT-licensed](skills/outcraft-design/LICENSE).
+The [checklist audit](evals/AUDIT.md) records what changed and why. The [evaluation suite](evals/README.md) ships fixtures and browser checks, and the [results](evals/RESULTS.md) include blind comparisons, screenshots, and activation evidence. [Research and attribution](skills/outcraft-design/NOTICE.md) identify what informed the [MIT-licensed package](skills/outcraft-design/LICENSE).

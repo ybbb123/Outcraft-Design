@@ -15,6 +15,13 @@ Choose duration from distance, repetition, and attention cost. Use quick onset f
 
 Use a transition when the UI can move directly between stable, reversible states. Use keyframes for a self-contained sequence. Use the project's animation tools or a controllable animation when playback needs to track a gesture, reverse a sequence, or coordinate several elements. During diagnosis, slow down the capture to find the discontinuity, then judge responsiveness at normal speed.
 
+## Tune the response
+
+- Acknowledge press, selection, or submit at the point of input. Give each transition a lead element. Start dependent changes when the lead makes their cause clear. Parallelize independent changes and keep repeated actions available during visual settling.
+- Tune an entrance for immediate perceptible progress, an exit for prompt clearance, and a moving object for continuity through its path. For springs, check stiffness by how quickly the object responds, damping by how it settles, and inherited velocity by how it releases from the hand. Use more damping where overshoot would obscure the target or suggest another state.
+- During a drag, preserve the grab offset and track the active pointer. Account for pointer cancellation, lost capture, and nested scrolling. Offer buttons or keyboard actions with an equivalent result. Define what happens when the user lets go before reaching a target.
+- For scroll stories, map progress to meaningful chapters and let readers pause or reverse by scrolling normally. Keep content in reading order with a usable static path, including under reduced motion. Test reversal, scroll restoration or a deep link, and the shortest viewport that can fit the pinned content. Use motion where it explains change or serves the story.
+
 ## Engineer for interruption
 
 - Animate from the current visual state when an action reverses or retargets. Test repeat activation, quick dismissal, keyboard use, resizing, and route changes. Cancel stale timers or animations when their target disappears.

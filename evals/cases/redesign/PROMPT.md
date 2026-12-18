@@ -1,0 +1,1 @@
+Redesign Parcel Desk to feel quiet, compact, and precise for staff making repeat bookings. Keep both destinations, prices, the form and simulated gateway, order history, and pending, failure, retry, and success behavior. Keep the entered data available after a failed booking. Verify the flow on a narrow phone and with the keyboard. Deliver working index.html.

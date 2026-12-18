@@ -4,7 +4,9 @@
 
 Trace the shortest useful path from the user's entry point to a meaningful result. At each decision, show the information that resolves it where it can be acted on. Keep controls near what they change. Give navigation a visible current location and preserve return paths, relevant filter state, or scroll position when the user is likely to revisit the view.
 
-Use real terms from the domain. Name actions for the result they produce. Put price, scope, dates, and constraints beside the decision they qualify. Ground proof, numbers, and claims in supplied material. In a prototype, make the boundary of simulated behavior clear.
+## Write for the decision
+
+Lead with what this is and what the person can do. Keep the product's language and approved facts. Place price, scope, dates, and constraints beside the decision they qualify. Read action labels aloud without surrounding copy. “Send request” and “Review request” set different expectations. Let the label reflect the actual result. For errors, name what happened and the next useful action while keeping valid work visible. Read the completed UI in context and in supported languages. In a prototype, make simulated behavior clear.
 
 ## Recompose for content and input
 

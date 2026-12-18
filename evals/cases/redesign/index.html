@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcel Desk</title>
+<style>
+  body { margin: 1.5rem; font: 1rem/1.5 system-ui; background: #e2eff0; color: #163544 }
+  main { max-width: 52rem; margin: auto }
+  form, #history { background: white; padding: 1.25rem; border-radius: .75rem; margin-block: 1rem }
+  label { display: block; font-weight: bold; margin-block-start: .75rem }
+  input, select, button { font: inherit; padding: .45rem }
+  button { margin-block-start: 1rem }
+  [role="status"] { min-height: 1.5em }
+</style>
+<main>
+  <h1>Parcel Desk</h1>
+  <a href="#history">Order history</a>
+  <form>
+    <label for="reference">Parcel reference</label>
+    <input id="reference" name="reference" required autocomplete="off">
+    <label for="destination">Destination</label>
+    <select id="destination" name="destination">
+      <option value="north">North Wharf · $12</option>
+      <option value="east">East Market · $18</option>
+    </select>
+    <div><button type="submit">Book parcel</button></div>
+    <p role="status"></p>
+  </form>
+  <section id="history" tabindex="-1">
+    <h2>Order history</h2>
+    <p id="empty">No bookings yet.</p>
+    <ul id="orders"></ul>
+  </section>
+</main>
+<script src="gateway.js"></script>
+<script>
+  const form = document.querySelector('form');
+  const button = form.querySelector('button');
+  const status = form.querySelector('[role=status]');
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (button.disabled) return;
+    const payload = Object.fromEntries(new FormData(form));
+    button.disabled = true;
+    status.textContent = 'Booking parcel…';
+    try {
+      const booking = await window.bookParcel(payload);
+      const item = document.createElement('li');
+      item.textContent = [booking.reference, booking.destination, booking.id].join(' · ');
+      document.querySelector('#orders').append(item);
+      document.querySelector('#empty').hidden = true;
+      status.textContent = 'Parcel booked.';
+      form.reset();
+    } catch {
+      status.textContent = 'Booking could not be completed. Try again.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
+</html>

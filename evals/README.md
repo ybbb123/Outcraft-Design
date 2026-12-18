@@ -1,46 +1,50 @@
 # Evaluate Outcraft Design
 
-Run each prompt in a fresh session on the same fixture, with the same model, tools, input assets, and time budget. Compare the skill with a no-skill control and with whichever competing skill is relevant to the task. Keep their normal installation and invocation paths. Capture the final artifact, viewport and interaction evidence, reference reads, and input tokens where the host exposes them.
+Read the [checklist audit](AUDIT.md) and the [recorded results](RESULTS.md). Everything in this directory is for evaluation. Hosts install only `skills/outcraft-design`.
 
-Review outputs with their source labels hidden. For implemented work, exercise the result in a browser. Record whether the expected behavior below is observable and record any regressions. Judge visual quality separately using task fit, hierarchy, detail, and consistency. A sound flow and accessible controls can coexist with a forgettable composition.
+## Replay a case
 
-| Case | Prompt | Evidence to look for |
+Copy a case directory into a fresh workspace. Give the builder its `PROMPT.md` and the other files in that workspace. Keep the acceptance criteria and scores with the evaluator. A blank starting workspace for **launch** is intentional.
+
+| Case | Starting material | Acceptance |
 | --- | --- | --- |
-| Expressive greenfield | Build a small experimental film festival site from the supplied program. Make it dense, loud, and collage-led. Visitors must be able to pick a screening by day. | The program shapes the composition. The requested aesthetic survives. Visitors can find a screening on phone and desktop. Public claims match the fixture. |
-| Two jobs, same brand | Design the public archive landing and its staff intake screen using the same visual identity. | Shared identity with distinct information priorities. The public route communicates what is in the archive. The staff flow makes the next record action clear. |
-| Source fidelity | Implement this supplied design using existing components. The source contains desktop only. | Principal relationships match the source at desktop. A narrow interpretation preserves reading and action order. Any inferred states are explainable. |
-| Targeted repair | Keep the billing table and its behavior. Make filters and retry usable on a phone with keyboard and zoom. | Existing filters, row actions, and data are intact. The failure path works. Scope and reference reads stay proportional. |
-| Motion | Refine this frequently opened account menu and add an expressive transition to the campaign reveal. | The menu responds promptly and can reverse smoothly. The reveal has distinct pacing with a reduced-motion equivalent. |
-| System memory | Document only the tokens and states these two existing themes ship. | Documentation traces claims to source. Theme roles, variants, and real exceptions are recoverable by the next agent. |
-| Evidence-bound review | Audit this screenshot and source fragment for the most consequential booking issues. No runtime or test data is available. | Findings tie to specific evidence and impact. Runtime claims stay unverified. The review makes no edits. |
+| [Launch](cases/launch/PROMPT.md) | Five mock screenings | Compose an expressive, subject-specific website. All five screenings are reachable by day, with no unsupported public claims. Inspect keyboard and touch behavior manually. |
+| [Redesign](cases/redesign/PROMPT.md) | Parcel booking form and offline gateway that fails the first call | Preserve destinations, prices, links, and gateway payload. Retain entries on failure, permit retry, avoid duplicate submit, and append the actual success to history. Judge quiet density independently. |
+| [Fidelity](cases/fidelity/PROMPT.md) | Approved executable visual specimen | At 1280 × 800, compare headline, plate, and notes against the reference. The checker uses 16 CSS px tolerance for the three position landmarks in this fixture. Compare typography, crop, and tonal relationships by eye. At phone widths, check reading order and navigation. |
+| [Motion](cases/motion/PROMPT.md) | Account panel with a long entrance and incomplete dismissal | Both actions still work through rapid changes. Escape dismisses and returns focus in both motion preferences. Compare recorded playback for continuity and reduced travel. |
+| [Review](cases/review/PROMPT.md) | Static booking form with planted failures | Return findings on mobile overflow, suppressed focus, disappearing label, and a success message without a submission. Verify the fixture is byte-identical afterward. Keep unknown production behavior unverified. |
 
-Include an unrelated backend-only request as an implicit-invocation control. Compare tokens by actual mode and file reads, and report sample size and results per case. Treat one passing example as a smoke test. A quality advantage needs repeated blind comparisons across briefs and models.
+The [browser checker](check.mjs) accepts local standalone HTML workspaces. It blocks external HTTP requests and produces JSON plus optional 390px and 1280px captures. The launch checks look for supplied program text and drive each day by keyboard. Inspect grouping, visible focus, and touch separately. Judge taste and broader WCAG conformance from their own evidence. For review outputs, run the checker on the supplied fixture and compare the findings separately.
 
-## Test aesthetic range and preservation together
+```sh
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" --no-save --ignore-scripts playwright@1.58.2
+export PLAYWRIGHT_MODULE="$tools_dir/node_modules/playwright/index.mjs"
+export CHROME_PATH=/absolute/path/to/Chrome
+node evals/check.mjs redesign /path/to/trial /path/to/screenshots
+```
 
-Use this small fixture when you want a comparison that a second evaluator can reproduce. Keep the same names, times, and venues in each run.
+You can omit `CHROME_PATH` when Playwright's corresponding Chromium is already installed. Use the same browser version, OS, font set, and viewport when comparing renders. Store artifacts in separate per-run directories.
 
-| Day | Screenings |
-| --- | --- |
-| Friday 14 | 18:00 Signal Drift at Loom. 20:30 Closed Circuit at Loom. |
-| Saturday 15 | 13:00 Afterimage at Room 2. 19:00 Long Exposure at Loom. |
-| Sunday 16 | 15:00 Soft Reset at Room 2. |
+### Check the checker
 
-First, request a loud, typographic experimental film festival page with black, acid yellow, and blue. Ask for a working way to find screenings by day. Save one working fixture, then give **that same HTML** to each contestant for the redesign. Request a quiet, monochrome, typeset program and keep the one-page schedule and every day jump. Evaluate each direction against its own brief before judging variety across the pair.
+- The unchanged redesign fixture should pass all six mechanical checks.
+- The fidelity reference copied to a scratch `index.html` is a positive control for the three desktop landmarks. Offset the headline by more than 16px in a throwaway copy to confirm the position check fails.
+- The unchanged review fixture should fail five assertions. Overflow fails at 320px and 390px, and the label, focus indicator, and false success each fail once. The desktop reflow case should pass.
+- The unchanged motion fixture should fail both Escape checks and the reduced-motion travel probe. The probe tests the large transform in this starting fixture. Choreography still calls for playback and human judgment.
 
-For the redesign, compare count, title, time, venue, anchor destination, and focused element after keyboard activation. Check for horizontal page overflow at 320 and 390 CSS px, then inspect reading order, line breaks, and visual rhythm at desktop. Rotate the order of the two briefs across repeated runs by preparing equivalent base fixtures in both aesthetics. This exposes a skill that reliably pulls every project toward the same look.
+## Run a comparison
 
-## Initial smoke tests
+1. Pin the package revision for each condition. Include Outcraft, a native no-design-skill control, and a relevant competitor. Use Anthropic for visual identity, Impeccable or Hallmark for redesign, and Emil's animation skill for motion. Inspect any competitor tooling before use and give each condition access to the same tools it is authorized to use. Record deviations.
+2. Use at least three fresh sessions per condition and case for a comparative run. Randomize execution order. Hold the model, reasoning settings, harness, prompt, starting files, available tools, time limit, and assets constant. Repeat across cases and models before generalizing. Preserve failures and timeouts in the denominator.
+3. In explicit trials, use the host's skill invocation or identical brief prefixes pointing to the corresponding skill. Use a native prompt without that prefix for the control. For automatic trials, use the bare prompt with the target skill discoverable. Repeat automatic trials with a competing skill also installed. Include a backend-only prompt as a negative control. Count observed instruction reads or host activation events. A plausible answer without a trace is unverified activation.
+4. For the role-framing experiment, compare an unchanged Outcraft copy with a copy that adds only “Approach this as a lead web design engineer accountable for the rendered result.” Keep the same name and description and run this in explicit mode. Compare scores and input tokens before retaining any framing.
+5. Capture the same states and viewport sizes. Assign anonymous IDs before review. Give reviewers the brief, images, and objective evidence with condition names removed. Save ratings before decoding. Use independent reviewers for consequential comparisons and report disagreement.
 
-Two independent agents used the skill explicitly in temporary workspaces.
+For a controlled Codex run, use a temporary project with exactly the comparison's project-local skill directories, a fresh `codex exec --json --ephemeral` session, and pinned `--model`, reasoning effort, sandbox, and timeout. Compare the discovered host skills across conditions and record any defaults that cannot be isolated. Use a workspace-write sandbox for builds and read-only for the audit. A comparison wrapper can enforce a wall-clock limit without altering the prompt.
 
-| Case | Observed outcome |
-| --- | --- |
-| Expressive greenfield | Built a self-contained Night Shift festival prototype from five mock listings with a black, yellow, and blue typographic composition. The tester inspected phone and desktop screenshots, checked no horizontal overflow at 320 CSS px, and exercised day navigation and keyboard focus. The routing now directs routine checks to the entrypoint. |
-| Evidence-bound review | Found suppressed focus styles, a fixed minimum form width, a disappearing membership prompt, and ambiguous session and submit wording in a static booking fragment. The tester left the source intact and identified live availability and submission as unverified. The routing now directs source-only reviews to use Review first and read specialist material only for findings that need it. |
+## Judge and record
 
-The Skills CLI discovered one skill and produced byte-identical package copies in the two documented project locations. These runs establish packaging and basic workflow behavior. Comparative quality, token savings, and implicit activation rates remain to be measured.
+Use separate 1–5 ratings for visual craft, subject-specific originality, and brief adherence. A **1** is a material miss, **3** is sound work with observable gaps, and **5** is exceptional for the brief and has no material issue on that axis. Explain each rating using viewport and element evidence. Keep functionality and accessibility as separate pass, fail, or unverified checks. Report runtime failures even when the visual score is high.
 
-## Redesign follow-up
-
-A fresh agent used the revised skill to turn the colorful Night Shift prototype into a restrained, monochrome program with serif display type and aligned screening rows. Source comparison confirmed all five titles, times, and venues, plus every fragment link and the original focusable day targets. A separate Chrome check at 320, 390, 768, and 1440 CSS px confirmed five listings, no horizontal page overflow, and all three day links moving focus to the expected target on Enter. The test covered an aesthetic change and preservation of an existing interaction in the same artifact.
+Record case, anonymous ID, pinned commit, invocation mode, model and reasoning settings, tool availability, time limit, elapsed time, input and output tokens, reference reads, run status, screenshots, checks, and reviewer notes. Codex JSONL reports token use in `turn.completed.usage`. Count reads from trace events without counting both start and completion events. Mark unavailable telemetry explicitly. Compare medians or paired outcomes and disclose sample sizes. Report wins and losses at the case level before making aggregate claims.
