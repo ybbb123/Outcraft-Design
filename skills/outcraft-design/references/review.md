@@ -4,15 +4,19 @@
 
 Use the evidence authorized by the brief. For a rendered change to existing work, compare the same route, screen size, content, and state before and after when possible. Use the project's browser and test tooling. A screenshot establishes visual layout at the captured state. Source can establish a missing label or an overflow constraint. Keyboard behavior, contrast over varying media, live state, and runtime performance need their own checks to verify actual behavior.
 
+## Capture a redesign baseline
+
+Before restructuring an existing surface, record the acceptance behavior it must retain. Follow links and deep links, note the form fields and resulting state, and identify hooks used by code or tests. Capture the primary flow and the most fragile reachable state with safe representative data. After the change, repeat those checks against the same data and inputs. Treat unexpected behavior changes as regressions even when the page looks better.
+
 ## Critique the experience
 
-Make a first pass through the user's primary task. Identify what draws attention, what it promises, and where the user needs to look or act next. Compare that sequence to the brief and name the biggest mismatch. Then inspect the relationships that explain the mismatch.
+Before looking at automated scores or implementation reasoning, make a first pass through the user's primary task. Identify what draws attention, what it promises, and where the user needs to look or act next. Compare that sequence to the brief and identify the mismatch with the most impact. Then inspect what causes it.
 
 - **Composition.** Inspect focal dominance, reading order, spacing rhythm, alignment, line breaks, crops, and the transition into secondary content. Identify a region where the visual weight disagrees with the content's job.
 - **Understanding.** Look for ambiguous actions, unsupported claims, controls far from what they change, missing decision information, or status the user must infer.
-- **Continuity.** For existing work, compare similar surfaces and account for behaviors such as deep links, filtering, submit, back navigation, and recovery that the change touches. For new work, look for inconsistent decisions under realistic content variation.
+- **Continuity.** Compare peer surfaces, widths, or states. Check that the visual rules still make sense on less favorable content and that the task stays recognizable across state changes.
 
-Treat an aesthetic judgment as a hypothesis about the audience and task. Explain its consequence and what would improve it.
+Report functional failures and blocked access as defects. Explain visual judgments in terms of the audience and task, and give the smallest change that tests the judgment. A passing automated check gives evidence about the rule it measures.
 
 ## Verify the affected risks
 

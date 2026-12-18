@@ -16,6 +16,20 @@ Review outputs with their source labels hidden. For implemented work, exercise t
 
 Include an unrelated backend-only request as an implicit-invocation control. Compare tokens by actual mode and file reads, and report sample size and results per case. Treat one passing example as a smoke test. A quality advantage needs repeated blind comparisons across briefs and models.
 
+## Test aesthetic range and preservation together
+
+Use this small fixture when you want a comparison that a second evaluator can reproduce. Keep the same names, times, and venues in each run.
+
+| Day | Screenings |
+| --- | --- |
+| Friday 14 | 18:00 Signal Drift at Loom. 20:30 Closed Circuit at Loom. |
+| Saturday 15 | 13:00 Afterimage at Room 2. 19:00 Long Exposure at Loom. |
+| Sunday 16 | 15:00 Soft Reset at Room 2. |
+
+First, request a loud, typographic experimental film festival page with black, acid yellow, and blue. Ask for a working way to find screenings by day. Save one working fixture, then give **that same HTML** to each contestant for the redesign. Request a quiet, monochrome, typeset program and keep the one-page schedule and every day jump. Evaluate each direction against its own brief before judging variety across the pair.
+
+For the redesign, compare count, title, time, venue, anchor destination, and focused element after keyboard activation. Check for horizontal page overflow at 320 and 390 CSS px, then inspect reading order, line breaks, and visual rhythm at desktop. Rotate the order of the two briefs across repeated runs by preparing equivalent base fixtures in both aesthetics. This exposes a skill that reliably pulls every project toward the same look.
+
 ## Initial smoke tests
 
 Two independent agents used the skill explicitly in temporary workspaces.
@@ -26,3 +40,7 @@ Two independent agents used the skill explicitly in temporary workspaces.
 | Evidence-bound review | Found suppressed focus styles, a fixed minimum form width, a disappearing membership prompt, and ambiguous session and submit wording in a static booking fragment. The tester left the source intact and identified live availability and submission as unverified. The routing now directs source-only reviews to use Review first and read specialist material only for findings that need it. |
 
 The Skills CLI discovered one skill and produced byte-identical package copies in the two documented project locations. These runs establish packaging and basic workflow behavior. Comparative quality, token savings, and implicit activation rates remain to be measured.
+
+## Redesign follow-up
+
+A fresh agent used the revised skill to turn the colorful Night Shift prototype into a restrained, monochrome program with serif display type and aligned screening rows. Source comparison confirmed all five titles, times, and venues, plus every fragment link and the original focusable day targets. A separate Chrome check at 320, 390, 768, and 1440 CSS px confirmed five listings, no horizontal page overflow, and all three day links moving focus to the expected target on Enter. The test covered an aesthetic change and preservation of an existing interaction in the same artifact.

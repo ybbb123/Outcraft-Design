@@ -13,6 +13,8 @@ Name what the movement communicates before choosing a technique. A popover can s
 
 Choose duration from distance, repetition, and attention cost. Use quick onset for discrete feedback, a continuous trajectory for spatial transitions, and spring behavior when the response should carry velocity from a gesture. Inherit existing motion tokens where that keeps adjacent interfaces coherent. Check against the actual interaction instead of tuning isolated numbers.
 
+Use a transition when the UI can move directly between stable, reversible states. Use keyframes for a self-contained sequence. Use the project's animation tools or a controllable animation when playback needs to track a gesture, reverse a sequence, or coordinate several elements. During diagnosis, slow down the capture to find the discontinuity, then judge responsiveness at normal speed.
+
 ## Engineer for interruption
 
 - Animate from the current visual state when an action reverses or retargets. Test repeat activation, quick dismissal, keyboard use, resizing, and route changes. Cancel stale timers or animations when their target disappears.

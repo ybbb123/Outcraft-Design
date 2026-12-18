@@ -2,7 +2,7 @@
 
 ## Find the source of truth
 
-Read the project's design documentation, theme definitions, shared components, and representative screens. Locate the source used by the target surface before changing an invocation or visual value. Compare implementations when they disagree. If code has drifted from explicit design intent, repair the drift within scope. If intent is unclear, follow the convention whose role matches the affected task and record consequential assumptions.
+Read the project's design documentation, theme definitions, shared components, and representative screens. Trace a representative component from its rendered state to the shared API, resolved tokens, and local overrides. Code is evidence of current behavior. Explicit design intent guides the requested target. Where these disagree, check which source the project treats as authoritative and trace the discrepancy before changing a shared value.
 
 ## Generalize observed decisions
 

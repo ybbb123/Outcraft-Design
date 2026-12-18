@@ -4,7 +4,7 @@
 
 Write a private one-sentence premise before committing to a substantial visual direction. Connect the audience's situation to a specific design decision and its effect. “First-time visitors choose a visit using the current program and the site photography” gives composition a starting point. A style adjective alone leaves the agent choosing from habit.
 
-When the brief permits exploration and the first idea feels interchangeable, sketch materially different directions in a few lines or rough compositions. Vary the focal content, reading order, density, or relationship between text and image. Pick the one whose trade-offs best serve the brief. Show alternatives when the user asks to compare them or a consequential choice genuinely needs their input.
+When the brief leaves the direction open and the first idea feels interchangeable, find a concrete source of structure in the subject. A film program can take its rhythm from a screening grid or sequence of stills. An equipment marketplace can organize decisions around compatibility. Explore changes to page anatomy, focal material, or interaction. Pick the direction that helps the audience act and has enough substance to carry an ordinary section as well as the opening.
 
 | Surface | Find its organizing principle |
 | --- | --- |
@@ -15,16 +15,14 @@ When the brief permits exploration and the first idea feels interchangeable, ske
 
 Hybrid pages can change priorities by region. Name the job of each region before choosing a pattern for it.
 
-## Make it visible
+## Choose how to prove it
 
-- Block in a representative first view and one ordinary content section or state. Establish reading order, alignment anchors, and the relationship between the strongest element and supporting content. Recompose the anchors when line length, crop, or density fails on a smaller canvas.
-- Use type roles with distinct jobs. Set measure, line height, and size against actual copy. Tune headings at their real line breaks and confirm font fallbacks, weights, and required scripts. Use color for emphasis and meaning. Check it on the surfaces and images it actually touches.
-- Make surfaces explain grouping, layering, or interaction. Repeat containers where items are peers. Change rhythm when the kind or importance of content changes. A deliberate asymmetry still needs a readable sequence and stable alignment.
-- Give each consequential image a job such as explaining a product, establishing place, comparing objects, or carrying a story. Inspect supplied material for aspect ratio, focal point, resolution, and usage rights. Source or generate material when available and appropriate. Use deliberate crops and sizes at different widths. Use a labeled placeholder when the finish depends on a missing asset the user must supply.
-- Check any visual motif against the brief. Would it still look inevitable if the copy and imagery changed to a different product? If so, strengthen the link between the layout and this product's actual material. Familiar patterns earn their place through recognizable use.
+- Work in code when the established system, data, or interaction will decide how the design feels. Prototype the difficult state with realistic content before repeating the pattern. Use a visual study when composition or art needs a decision that code alone would take longer to explore. Show alternatives when the user requests them or an unresolved direction needs their choice.
+- Inspect the available asset's crop, resolution, role, and permitted use before designing around it. Treat a generated mockup as a composition study. Implement actual controls and text in the interface and prepare separate media for the parts that need imagery. If a required asset remains missing, make its replacement point explicit.
+- In a redesign, identify which changes are visual, which reshape the journey, and which alter product behavior. Keep visual exploration within that scope.
 
 ## Translate a reference
 
-Establish whether the source is a design to implement or inspiration for a new one. For an authorized design, inspect available frames, assets, type, sizing relationships, and component states. Infer unseen widths and states from its logic and verify them against the requested flows. For inspiration, extract properties such as scale contrast, grid, cadence, or image treatment and derive an original composition from the brief. Keep differences caused by missing fonts, assets, or absent states traceable to a decision.
+For inspiration, extract relationships such as scale contrast, grid, cadence, or image treatment, then derive an original composition from the brief. For an approved design to implement, record the dominant geometry at the supplied frame size. Use outer gutters, alignment anchors, type baselines, line breaks, media crop, and control positions as landmarks. Match those relationships in a capture with equivalent content and viewport. Correct structure before styling. Infer missing states and widths from the design's logic and test them with the real journey. Explain material deviations from the supplied design.
 
 Finish when the focal point and page sequence are legible at the relevant widths, the key asset and copy decisions are grounded in available material, and the same premise explains both the strongest and quieter sections.

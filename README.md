@@ -1,6 +1,6 @@
 # Outcraft Design
 
-Outcraft Design is an Agent Skill for designing, building, and reviewing websites and web apps. It works from the product brief, real content, and the project's visual language. For a new site it helps establish a direction and carry it through production. For an existing interface it can work at the scale of a single interaction or a full redesign.
+Outcraft Design gives coding agents a design workflow for websites and web apps. Build an original site from a brief, carry an approved mockup into code, or redesign an existing interface and verify that its workflows still function.
 
 ## Install
 
@@ -29,6 +29,6 @@ Start a new agent session if it caches skill discovery. The installed skill has 
 - **Review.** “Review our booking flow for clarity, keyboard use, and failure recovery. Prioritize findings and point to the evidence.”
 - **Document.** “Capture the tokens and component variants our two themes actually use. Update our design documentation.”
 
-The [entrypoint](skills/outcraft-design/SKILL.md) covers the shared workflow in roughly 500 words. It points to five references for direction, experience, motion, systems, and review. A local fix can use the entrypoint alone. A broad redesign can load several references as its decisions require them.
+The [entrypoint](skills/outcraft-design/SKILL.md) covers the shared workflow in under 500 words. Six references give the agent more depth when a decision needs it. The visual craft guide maps visible symptoms to specific changes in type, layout, color, and density. The redesign workflow checks before and after behavior. A local fix can use the entrypoint alone.
 
 [Evaluation cases](evals/README.md) cover custom aesthetics, existing-product constraints, and verification. [Research and attribution](skills/outcraft-design/NOTICE.md) identify what informed the skill. The packaged skill is [MIT-licensed](skills/outcraft-design/LICENSE).
