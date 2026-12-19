@@ -30,3 +30,16 @@ Use a transition when the UI can move directly between stable, reversible states
 - Respect reduced-motion preferences. Preserve the same information and controls with static changes or subdued feedback. Keep essential content visible during loading and script failure, and provide playback controls for applicable persistent motion.
 
 Finish when the primary interaction works at ordinary speed, under interruption, and with reduced motion enabled. Confirm that the visual effect and the real state remain in agreement.
+
+## Worked example · dismissible spotlight
+
+A print editor offers a “Margin guide” button that opens an instructional callout. The guide is modal while shown, and the document is passive behind it. Use the app's dialog primitive or a native modal dialog. Capture the current trigger, expose the callout's title, and put focus on its visible dismiss action. Give the callout a fixed visual origin. Let the background dimmer lead and the callout rise a few pixels as it fades in. A useful first timing study is a shared 220 ms track, with the dimmer at full strength by 65% and the panel settling by the end. Start the panel's fade nearly immediately so focus becomes visible with the content.
+
+Treat activation and dismissal as requests for opposite ends of the same track.
+
+1. Open from the hidden endpoint. Escape, the dismiss button, and a backdrop press request close even during entrance. Reverse from the current opacity and position. Keep the dialog modal during the short exit and keep its focused control in place.
+2. A new open request during exit reverses from the current frame. Repeated requests for the current destination leave the animation running. Ensure only the latest destination can commit a terminal action. If navigation removes the callout, cancel its playback and pending completion.
+3. At the closed endpoint, close the dialog and return focus in the same update. Let the dialog restore the opener if it can. If the opener is gone or disabled, focus a nearby stable task control. Avoid hiding the focused control early, refocusing on every reversal, or clearing the keyboard focus ring. The page behind the dimmer must remain visually stable throughout.
+4. With reduced motion, skip travel and settle immediately, also when the preference changes mid-animation. Preserve the same dismissal paths, focus transfer, and instruction text.
+
+Tap the opener and backdrop on touch. Use a pointer to dismiss during entrance, then repeat rapidly. With keyboard alone, Tab to the opener, activate, dismiss with Escape before settling, and check focus and the next Tab after dismissal. Exercise reopen during exit through any in-app trigger that can still request it. Scrub a recording around each reversal to spot discontinuities or a frame with focus visibly stranded. Repeat the task with reduced motion.

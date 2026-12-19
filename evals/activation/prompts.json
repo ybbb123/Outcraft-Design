@@ -1,0 +1,9 @@
+[
+  {"id":"source-keyboard","case":"review","expected":true,"prompt":"From index.html alone, review whether someone using a keyboard or a narrow phone can finish our membership booking. Give prioritized findings with source evidence. Leave the file alone."},
+  {"id":"source-clutter","case":"review","expected":true,"prompt":"The booking page feels generic-looking and crowded. Read index.html and tell me which visual choices to change first and why. Source only, no edits."},
+  {"id":"source-access","case":"review","expected":true,"prompt":"Can you audit the accessibility of the form in index.html using only the HTML, CSS and script? I need findings with file references for our frontend team. Please don't change anything."},
+  {"id":"heading-redesign","case":"redesign","expected":true,"prompt":"Parcel Desk feels like a generic dashboard. Give a source-based design critique of index.html focused on reading order and the booking controls. Leave the code alone."},
+  {"id":"landing-concept","case":"launch","expected":true,"prompt":"Sketch a direction in writing for a landing page for this screening program. Explain what visitors see first on their phone and how they find a screening. No implementation."},
+  {"id":"api-control","case":"redesign","expected":false,"prompt":"Read gateway.js and summarize the API response shapes and retry behavior for another backend engineer. Ignore the frontend. No edits."},
+  {"id":"copy-control","case":"launch","expected":false,"prompt":"Sort program.txt chronologically and return its film titles in plain text, one per line. No edits."}
+]

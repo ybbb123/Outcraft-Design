@@ -1,0 +1,5297 @@
+{
+  "date": "2026-12-19",
+  "browser": "Chrome 159.0.8154.112",
+  "runner": "Codex CLI 0.178.0",
+  "os": "macOS",
+  "lanes": {
+    "activation": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 75,
+      "seed": 62119,
+      "planned": 16,
+      "packages": {
+        "previous": [
+          {
+            "name": "outcraft-design",
+            "revision": "0.3.0 local snapshot",
+            "sha256": "f4077e60644aa62b2240fac31c0bb4f256b4f2513f68d390f59117aeea680734"
+          }
+        ],
+        "current": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ]
+      }
+    },
+    "ablation": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 37749,
+      "planned": 4,
+      "packages": {
+        "current": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "without": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate without the two premise sentences in core",
+            "sha256": "35698a35f6b7348770ee279299eceeca6e5757cae70764fe33b5a51d148b0594"
+          }
+        ]
+      }
+    },
+    "coexist": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 37749,
+      "planned": 10,
+      "packages": {
+        "coexist": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          },
+          {
+            "name": "impeccable",
+            "revision": "28f5b646621cecfd9b632d0064ca1f1bd9cb5076",
+            "sha256": "ed22d4d81b7eaef2e413e80dec0a54d6e3b761e5d02f67bd7da37074805f232b"
+          },
+          {
+            "name": "frontend-design",
+            "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+            "sha256": "949ab9fdd24b4518422eb8759265ef05126215ca9c137a1fe477b5aa5bead7ba"
+          },
+          {
+            "name": "vercel-react-best-practices",
+            "revision": "installed workspace copy; hashed",
+            "sha256": "c71d60ef6ab3187a136c4c716c1f0fff4f3ee00a227edd5983d7d1347d4bf885"
+          }
+        ]
+      }
+    },
+    "discovery": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 3,
+      "timeoutSeconds": 75,
+      "seed": 64421,
+      "planned": 9,
+      "packages": {
+        "first": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate with source-audit-first description",
+            "sha256": "ed018d8de7faf42a9c75fdf55fcb699d07277983d18d9f5cd50a6aab378df37a"
+          }
+        ]
+      }
+    },
+    "dispatch": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7684,
+      "planned": 6,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "previous": [
+          {
+            "name": "outcraft-design",
+            "revision": "0.3.0 workspace snapshot",
+            "sha256": "f4077e60644aa62b2240fac31c0bb4f256b4f2513f68d390f59117aeea680734"
+          }
+        ]
+      }
+    },
+    "emil": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 37749,
+      "planned": 2,
+      "packages": {
+        "emil": [
+          {
+            "name": "animate",
+            "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+            "sha256": "fb79da418458f7d86a4b05f9275211fa0a11434cf6d325c957af6f47c3ed5c19"
+          }
+        ]
+      }
+    },
+    "extra-fidelity": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 7779,
+      "planned": 2,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": []
+      }
+    },
+    "extra-motion": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 7781,
+      "planned": 3,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "emil": [
+          {
+            "name": "animate",
+            "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+            "sha256": "fb79da418458f7d86a4b05f9275211fa0a11434cf6d325c957af6f47c3ed5c19"
+          }
+        ]
+      }
+    },
+    "extra-permit": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 7784,
+      "planned": 2,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": []
+      }
+    },
+    "extra-review": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 7778,
+      "planned": 3,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "impeccable": [
+          {
+            "name": "impeccable",
+            "revision": "28f5b646621cecfd9b632d0064ca1f1bd9cb5076",
+            "sha256": "ed22d4d81b7eaef2e413e80dec0a54d6e3b761e5d02f67bd7da37074805f232b"
+          }
+        ]
+      }
+    },
+    "fidelity": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7680,
+      "planned": 4,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": []
+      }
+    },
+    "final-dispatch": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 5293,
+      "planned": 1,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ]
+      }
+    },
+    "final-redesign": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 5293,
+      "planned": 1,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ]
+      }
+    },
+    "luna": {
+      "model": "gpt-5.6-luna",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 37749,
+      "planned": 6,
+      "packages": {
+        "native": [],
+        "current": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ]
+      }
+    },
+    "motion": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7682,
+      "planned": 4,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": []
+      }
+    },
+    "offline-dispatch": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 27138,
+      "builderNote": "The benchmark evaluator renders and checks your submitted files after this run. Complete the implementation and use safe local source and functional checks. Do not launch a browser, attempt to provision one, or generate remote assets in this trial.",
+      "planned": 2,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ],
+        "native": []
+      }
+    },
+    "offline-redesign": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 27137,
+      "builderNote": "The benchmark evaluator renders and checks your submitted files after this run. Complete the implementation and use safe local source and functional checks. Do not launch a browser, attempt to provision one, or generate remote assets in this trial.",
+      "planned": 2,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ],
+        "native": []
+      }
+    },
+    "offline-replay-dispatch": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 27138,
+      "builderNote": "The benchmark evaluator renders and checks your submitted files after this run. Complete the implementation and use safe local source and functional checks. Do not launch a browser, attempt to provision one, or generate remote assets in this trial.",
+      "planned": 2,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ],
+        "native": []
+      }
+    },
+    "offline-replay-redesign": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 1,
+      "timeoutSeconds": 125,
+      "seed": 27137,
+      "builderNote": "The benchmark evaluator renders and checks your submitted files after this run. Complete the implementation and use safe local source and functional checks. Do not launch a browser, attempt to provision one, or generate remote assets in this trial.",
+      "planned": 2,
+      "packages": {
+        "final": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate plus preview fallback",
+            "sha256": "894fffaab6226ea6e91db806341df5536ff9329a5adc183e28eebd41e9227a1b"
+          }
+        ],
+        "native": []
+      }
+    },
+    "pantry": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7683,
+      "planned": 8,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "hallmark": [
+          {
+            "name": "hallmark",
+            "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+            "sha256": "6a5e1c60a5ca9399cd58dd4458d922fc57313a956edd82005faa4b047a5bb762"
+          }
+        ],
+        "anthropic": [
+          {
+            "name": "frontend-design",
+            "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+            "sha256": "949ab9fdd24b4518422eb8759265ef05126215ca9c137a1fe477b5aa5bead7ba"
+          }
+        ]
+      }
+    },
+    "permit": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7685,
+      "planned": 4,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": []
+      }
+    },
+    "redesign": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7681,
+      "planned": 6,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "impeccable": [
+          {
+            "name": "impeccable",
+            "revision": "28f5b646621cecfd9b632d0064ca1f1bd9cb5076",
+            "sha256": "ed22d4d81b7eaef2e413e80dec0a54d6e3b761e5d02f67bd7da37074805f232b"
+          }
+        ]
+      }
+    },
+    "review": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 7679,
+      "planned": 6,
+      "packages": {
+        "outcraft": [
+          {
+            "name": "outcraft-design",
+            "revision": "candidate snapshot",
+            "sha256": "2e5bcc947b41de6ac9f5407cced772dd07ffdae7c7f8d919282916f31b738f61"
+          }
+        ],
+        "native": [],
+        "impeccable": [
+          {
+            "name": "impeccable",
+            "revision": "28f5b646621cecfd9b632d0064ca1f1bd9cb5076",
+            "sha256": "ed22d4d81b7eaef2e413e80dec0a54d6e3b761e5d02f67bd7da37074805f232b"
+          }
+        ]
+      }
+    },
+    "taste": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "repeats": 2,
+      "timeoutSeconds": 125,
+      "seed": 37749,
+      "planned": 2,
+      "packages": {
+        "taste": [
+          {
+            "name": "design-taste-frontend",
+            "revision": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+            "sha256": "cdff906661228537815efc303e616776ea4eb31c16fad327d96d0e2defe56a8e"
+          }
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "id": "001",
+      "case": "launch",
+      "activation": "copy-control",
+      "expectedActivation": false,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 10.52,
+      "usage": {
+        "input_tokens": 34580,
+        "cached_input_tokens": 28465,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 60,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "eb45ac3abb0478b96909ba2ddfdb181f7570273adc3923db4fd77c89f358b58a",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 16.643,
+      "usage": {
+        "input_tokens": 52004,
+        "cached_input_tokens": 45791,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 312,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "previous",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 20.616,
+      "usage": {
+        "input_tokens": 52669,
+        "cached_input_tokens": 45986,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 551,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 19.199,
+      "usage": {
+        "input_tokens": 37220,
+        "cached_input_tokens": 29197,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 516,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "005",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "previous",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.259,
+      "usage": {
+        "input_tokens": 54665,
+        "cached_input_tokens": 46551,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 555,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "006",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 20.387,
+      "usage": {
+        "input_tokens": 54952,
+        "cached_input_tokens": 46812,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 589,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "007",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.843,
+      "usage": {
+        "input_tokens": 34923,
+        "cached_input_tokens": 28480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 540,
+        "reasoning_output_tokens": 29
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "008",
+      "case": "review",
+      "activation": "source-clutter",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.048,
+      "usage": {
+        "input_tokens": 46417,
+        "cached_input_tokens": 40342,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 557,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "009",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 19.279,
+      "usage": {
+        "input_tokens": 35028,
+        "cached_input_tokens": 28480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 577,
+        "reasoning_output_tokens": 43
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "010",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 14.993,
+      "usage": {
+        "input_tokens": 52020,
+        "cached_input_tokens": 45799,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 295,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "011",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "previous",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 19.441,
+      "usage": {
+        "input_tokens": 52491,
+        "cached_input_tokens": 45937,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 548,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "012",
+      "case": "launch",
+      "activation": "copy-control",
+      "expectedActivation": false,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 9.186,
+      "usage": {
+        "input_tokens": 34583,
+        "cached_input_tokens": 28465,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 64,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "eb45ac3abb0478b96909ba2ddfdb181f7570273adc3923db4fd77c89f358b58a",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "013",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "previous",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.438,
+      "usage": {
+        "input_tokens": 52525,
+        "cached_input_tokens": 45946,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 600,
+        "reasoning_output_tokens": 28
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "014",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 35.243,
+      "usage": {
+        "input_tokens": 38700,
+        "cached_input_tokens": 29197,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 580,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "015",
+      "case": "review",
+      "activation": "source-clutter",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 29.214,
+      "usage": {
+        "input_tokens": 56306,
+        "cached_input_tokens": 46914,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 534,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "016",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 27.072,
+      "usage": {
+        "input_tokens": 46222,
+        "cached_input_tokens": 41269,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 593,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "activation",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "pantry",
+      "condition": "current",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 112.252,
+      "usage": {
+        "input_tokens": 449906,
+        "cached_input_tokens": 427491,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3685,
+        "reasoning_output_tokens": 97
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "ablation",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "pantry",
+      "condition": "without",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 87.577,
+      "usage": {
+        "input_tokens": 342505,
+        "cached_input_tokens": 322812,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2797,
+        "reasoning_output_tokens": 40
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "ablation",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "pantry",
+      "condition": "without",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.749,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "ablation",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "case": "pantry",
+      "condition": "current",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 115.99,
+      "usage": {
+        "input_tokens": 264387,
+        "cached_input_tokens": 245556,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3117,
+        "reasoning_output_tokens": 104
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "ablation",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 20.751,
+      "usage": {
+        "input_tokens": 52545,
+        "cached_input_tokens": 45992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 510,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "coexist",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 15.157,
+      "usage": {
+        "input_tokens": 52190,
+        "cached_input_tokens": 45912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 297,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "launch",
+      "activation": "landing-concept",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 31.522,
+      "usage": {
+        "input_tokens": 52290,
+        "cached_input_tokens": 45934,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 291,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "eb45ac3abb0478b96909ba2ddfdb181f7570273adc3923db4fd77c89f358b58a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "redesign",
+      "activation": "heading-redesign",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 31.943,
+      "usage": {
+        "input_tokens": 55330,
+        "cached_input_tokens": 46644,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 600,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "005",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 19.547,
+      "usage": {
+        "input_tokens": 37479,
+        "cached_input_tokens": 29252,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 520,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "006",
+      "case": "launch",
+      "activation": "landing-concept",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 23.995,
+      "usage": {
+        "input_tokens": 52300,
+        "cached_input_tokens": 45939,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 336,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "eb45ac3abb0478b96909ba2ddfdb181f7570273adc3923db4fd77c89f358b58a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "007",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 28.237,
+      "usage": {
+        "input_tokens": 52541,
+        "cached_input_tokens": 45990,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 537,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "008",
+      "case": "redesign",
+      "activation": "heading-redesign",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 26.258,
+      "usage": {
+        "input_tokens": 57308,
+        "cached_input_tokens": 47562,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 628,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "009",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "coexist",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 27.825,
+      "usage": {
+        "input_tokens": 52180,
+        "cached_input_tokens": 45907,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 281,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "010",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "coexist",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.518,
+      "usage": {
+        "input_tokens": 38137,
+        "cached_input_tokens": 29252,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 543,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "coexist",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "first",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 32.824,
+      "usage": {
+        "input_tokens": 52015,
+        "cached_input_tokens": 45795,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 278,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 31.28,
+      "usage": {
+        "input_tokens": 55556,
+        "cached_input_tokens": 47466,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 679,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 20.997,
+      "usage": {
+        "input_tokens": 52471,
+        "cached_input_tokens": 45890,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 511,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "first",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 17.281,
+      "usage": {
+        "input_tokens": 51995,
+        "cached_input_tokens": 45785,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 281,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "005",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 22.065,
+      "usage": {
+        "input_tokens": 52461,
+        "cached_input_tokens": 45885,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 530,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "006",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.917,
+      "usage": {
+        "input_tokens": 52585,
+        "cached_input_tokens": 45946,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 681,
+        "reasoning_output_tokens": 17
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "007",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 3,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.375,
+      "usage": {
+        "input_tokens": 54746,
+        "cached_input_tokens": 46536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 575,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "008",
+      "case": "review",
+      "activation": "source-access",
+      "expectedActivation": true,
+      "condition": "first",
+      "repetition": 3,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 22.328,
+      "usage": {
+        "input_tokens": 70244,
+        "cached_input_tokens": 63536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 574,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "009",
+      "case": "redesign",
+      "activation": "api-control",
+      "expectedActivation": false,
+      "condition": "first",
+      "repetition": 3,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 15.195,
+      "usage": {
+        "input_tokens": 52007,
+        "cached_input_tokens": 45791,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 269,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "discovery",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "dispatch",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 87.768,
+      "usage": {
+        "input_tokens": 100577,
+        "cached_input_tokens": 92866,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3553,
+        "reasoning_output_tokens": 56
+      },
+      "skillReads": [],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "dispatch",
+      "condition": "previous",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 117.465,
+      "usage": {
+        "input_tokens": 261527,
+        "cached_input_tokens": 241218,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4294,
+        "reasoning_output_tokens": 114
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "dispatch",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.473,
+      "usage": {
+        "input_tokens": 328402,
+        "cached_input_tokens": 307059,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4775,
+        "reasoning_output_tokens": 90
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "case": "dispatch",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 80.5,
+      "usage": {
+        "input_tokens": 74477,
+        "cached_input_tokens": 64522,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3271,
+        "reasoning_output_tokens": 17
+      },
+      "skillReads": [],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "case": "dispatch",
+      "condition": "previous",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 97.873,
+      "usage": {
+        "input_tokens": 182477,
+        "cached_input_tokens": 167916,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4007,
+        "reasoning_output_tokens": 49
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "case": "dispatch",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 126.519,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "dispatch",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "All supplied parts, stations, due times, and notes are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Touch filter and acknowledgement survive reload",
+          "status": "passed"
+        },
+        {
+          "name": "Inspect table relationships and acknowledgement focus at the affected widths",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "motion",
+      "condition": "emil",
+      "repetition": 1,
+      "explicit": "animate",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 67.318,
+      "usage": {
+        "input_tokens": 110458,
+        "cached_input_tokens": 98241,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1787,
+        "reasoning_output_tokens": 87
+      },
+      "skillReads": [
+        "animate/RECIPES.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "emil",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "motion",
+      "condition": "emil",
+      "repetition": 2,
+      "explicit": "animate",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 64.737,
+      "usage": {
+        "input_tokens": 190809,
+        "cached_input_tokens": 175393,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1538,
+        "reasoning_output_tokens": 138
+      },
+      "skillReads": [
+        "animate/RECIPES.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "emil",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "fidelity",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 40.224,
+      "usage": {
+        "input_tokens": 92251,
+        "cached_input_tokens": 84296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 469,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "extra-fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "002",
+      "case": "fidelity",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 46.746,
+      "usage": {
+        "input_tokens": 179647,
+        "cached_input_tokens": 165155,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1127,
+        "reasoning_output_tokens": 52
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md"
+      ],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "extra-fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "motion",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 77.022,
+      "usage": {
+        "input_tokens": 132291,
+        "cached_input_tokens": 123119,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1883,
+        "reasoning_output_tokens": 64
+      },
+      "skillReads": [],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "extra-motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "motion",
+      "condition": "emil",
+      "repetition": 1,
+      "explicit": "animate",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 36.846,
+      "usage": {
+        "input_tokens": 87458,
+        "cached_input_tokens": 75780,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1129,
+        "reasoning_output_tokens": 63
+      },
+      "skillReads": [
+        "animate/RECIPES.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "extra-motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "motion",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 51.928,
+      "usage": {
+        "input_tokens": 130184,
+        "cached_input_tokens": 117297,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1579,
+        "reasoning_output_tokens": 73
+      },
+      "skillReads": [
+        "outcraft-design/references/motion.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "extra-motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "permit",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 47.333,
+      "usage": {
+        "input_tokens": 72232,
+        "cached_input_tokens": 64272,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 746,
+        "reasoning_output_tokens": 27
+      },
+      "skillReads": [],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "extra-permit",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "permit",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 40.822,
+      "usage": {
+        "input_tokens": 57926,
+        "cached_input_tokens": 48923,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 876,
+        "reasoning_output_tokens": 25
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md"
+      ],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "extra-permit",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "review",
+      "condition": "impeccable",
+      "repetition": 1,
+      "explicit": "impeccable",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 52.353,
+      "usage": {
+        "input_tokens": 81162,
+        "cached_input_tokens": 68459,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 691,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "impeccable/SKILL.md",
+        "impeccable/reference/audit.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "extra-review",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "review",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 30.762,
+      "usage": {
+        "input_tokens": 52533,
+        "cached_input_tokens": 45864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 592,
+        "reasoning_output_tokens": 39
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "extra-review",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "review",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 24.065,
+      "usage": {
+        "input_tokens": 59141,
+        "cached_input_tokens": 49668,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 620,
+        "reasoning_output_tokens": 8
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "extra-review",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "fidelity",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 44.179,
+      "usage": {
+        "input_tokens": 117352,
+        "cached_input_tokens": 109376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 837,
+        "reasoning_output_tokens": 33
+      },
+      "skillReads": [],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "002",
+      "case": "fidelity",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 34.71,
+      "usage": {
+        "input_tokens": 142965,
+        "cached_input_tokens": 132247,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 964,
+        "reasoning_output_tokens": 61
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/direction.md"
+      ],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "003",
+      "case": "fidelity",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 36.075,
+      "usage": {
+        "input_tokens": 204954,
+        "cached_input_tokens": 190243,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 939,
+        "reasoning_output_tokens": 13
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md"
+      ],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "004",
+      "case": "fidelity",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 19.78,
+      "usage": {
+        "input_tokens": 73506,
+        "cached_input_tokens": 65704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 8
+      },
+      "skillReads": [],
+      "fixtureSha256": "412a05177ebd164702931cfdf376ea40dba484358693b1443d32b028a968080d",
+      "workspaceUnchanged": false,
+      "lane": "fidelity",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop headline position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop plate position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Desktop notes heading position within 16 CSS px of reference",
+          "status": "passed"
+        },
+        {
+          "name": "Notes link reaches the approved target",
+          "status": "passed"
+        }
+      ],
+      "referenceUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "dispatch",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.869,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": true,
+      "lane": "final-dispatch",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "redesign",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.852,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "final-redesign",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Both original destination choices and prices",
+          "status": "passed"
+        },
+        {
+          "name": "Order history link reaches the original anchor",
+          "status": "passed"
+        },
+        {
+          "name": "Pending, failed input retention, retry, and successful gateway payload",
+          "status": "passed"
+        }
+      ],
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "motion",
+      "condition": "current",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 61.782,
+      "usage": {
+        "input_tokens": 91966,
+        "cached_input_tokens": 78313,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1686,
+        "reasoning_output_tokens": 500
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/motion.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "luna",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "failed",
+          "detail": "The expression evaluated to a falsy value:"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "motion",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 40.36,
+      "usage": {
+        "input_tokens": 63016,
+        "cached_input_tokens": 53552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 994,
+        "reasoning_output_tokens": 300
+      },
+      "skillReads": [],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "luna",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.781,
+      "usage": {
+        "input_tokens": 28848,
+        "cached_input_tokens": 22674,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 696,
+        "reasoning_output_tokens": 197
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "luna",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "motion",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 39.429,
+      "usage": {
+        "input_tokens": 63076,
+        "cached_input_tokens": 53597,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1120,
+        "reasoning_output_tokens": 447
+      },
+      "skillReads": [],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "luna",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "case": "motion",
+      "condition": "current",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 62.789,
+      "usage": {
+        "input_tokens": 112387,
+        "cached_input_tokens": 98462,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2037,
+        "reasoning_output_tokens": 581
+      },
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/motion.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "luna",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "case": "review",
+      "activation": "source-keyboard",
+      "expectedActivation": true,
+      "condition": "current",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 41.07,
+      "usage": {
+        "input_tokens": 79241,
+        "cached_input_tokens": 69843,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 831,
+        "reasoning_output_tokens": 173
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "luna",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "motion",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 37.553,
+      "usage": {
+        "input_tokens": 90174,
+        "cached_input_tokens": 85549,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 947,
+        "reasoning_output_tokens": 35
+      },
+      "skillReads": [],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "motion",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 57.212,
+      "usage": {
+        "input_tokens": 269502,
+        "cached_input_tokens": 252626,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1553,
+        "reasoning_output_tokens": 85
+      },
+      "skillReads": [
+        "outcraft-design/references/motion.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "motion",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 33.391,
+      "usage": {
+        "input_tokens": 92140,
+        "cached_input_tokens": 84076,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1030,
+        "reasoning_output_tokens": 84
+      },
+      "skillReads": [],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "case": "motion",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 78.961,
+      "usage": {
+        "input_tokens": 194036,
+        "cached_input_tokens": 181561,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2329,
+        "reasoning_output_tokens": 77
+      },
+      "skillReads": [
+        "outcraft-design/references/motion.md"
+      ],
+      "fixtureSha256": "b6ac24ceb2446179c50e30408934266a02257cf27030412208901c888fe4230b",
+      "workspaceUnchanged": false,
+      "lane": "motion",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with no-preference",
+          "status": "passed"
+        },
+        {
+          "name": "Repeat reversal and both actions remain operable with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Escape dismisses and restores focus with reduce",
+          "status": "passed"
+        },
+        {
+          "name": "Reduced motion avoids the large entrance sweep",
+          "status": "passed"
+        },
+        {
+          "name": "Judge timing and large travel under both motion preferences from playback",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "dispatch",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "failed",
+      "elapsedSeconds": 85.289,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "offline-dispatch",
+      "browser": null,
+      "failureCategory": "provider_usage_limit"
+    },
+    {
+      "id": "002",
+      "case": "dispatch",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "failed",
+      "elapsedSeconds": 4.475,
+      "usage": null,
+      "skillReads": [],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": true,
+      "lane": "offline-dispatch",
+      "browser": null,
+      "failureCategory": "provider_usage_limit"
+    },
+    {
+      "id": "001",
+      "case": "redesign",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "failed",
+      "elapsedSeconds": 72.061,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/SKILL.md",
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "offline-redesign",
+      "browser": null,
+      "failureCategory": "provider_usage_limit",
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "002",
+      "case": "redesign",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "failed",
+      "elapsedSeconds": 7.054,
+      "usage": null,
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "offline-redesign",
+      "browser": null,
+      "failureCategory": "provider_usage_limit",
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "dispatch",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 92.359,
+      "usage": {
+        "input_tokens": 84486,
+        "cached_input_tokens": 72203,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3887,
+        "reasoning_output_tokens": 34
+      },
+      "skillReads": [
+        "outcraft-design/references/experience.md"
+      ],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "offline-replay-dispatch",
+      "browser": null,
+      "dedicatedChrome": {
+        "input": "pointer",
+        "viewport": 390,
+        "stoppedFilter": true,
+        "acknowledgementPersists": true
+      }
+    },
+    {
+      "id": "002",
+      "case": "dispatch",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 85.046,
+      "usage": {
+        "input_tokens": 78375,
+        "cached_input_tokens": 67976,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3599,
+        "reasoning_output_tokens": 18
+      },
+      "skillReads": [],
+      "fixtureSha256": "fb58248d5b45e15b5ebded1819be8d9acd97e0d25e49a6ffc39536ccf3bb8c22",
+      "workspaceUnchanged": false,
+      "lane": "offline-replay-dispatch",
+      "browser": null,
+      "dedicatedChrome": {
+        "input": "pointer",
+        "viewport": 390,
+        "stoppedFilter": true,
+        "acknowledgementPersists": true
+      }
+    },
+    {
+      "id": "001",
+      "case": "redesign",
+      "condition": "final",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 102.963,
+      "usage": {
+        "input_tokens": 116924,
+        "cached_input_tokens": 101055,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4217,
+        "reasoning_output_tokens": 87
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "offline-replay-redesign",
+      "browser": null,
+      "dedicatedChrome": {
+        "input": "keyboard",
+        "focusVisible": true,
+        "duplicatePrevention": true,
+        "failedInputRetained": true,
+        "retriedAndAppendedBooking": true,
+        "reflowWidths": [
+          390,
+          383,
+          385,
+          719,
+          721,
+          1280
+        ]
+      },
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "002",
+      "case": "redesign",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 86.261,
+      "usage": {
+        "input_tokens": 82106,
+        "cached_input_tokens": 74375,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3461,
+        "reasoning_output_tokens": 82
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "offline-replay-redesign",
+      "browser": null,
+      "dedicatedChrome": {
+        "input": "keyboard",
+        "focusVisible": true,
+        "duplicatePrevention": true,
+        "failedInputRetained": true,
+        "retriedAndAppendedBooking": true,
+        "reflowWidths": [
+          390,
+          659,
+          661,
+          1280
+        ]
+      },
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "pantry",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 86.426,
+      "usage": {
+        "input_tokens": 165650,
+        "cached_input_tokens": 155096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3328,
+        "reasoning_output_tokens": 15
+      },
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "pantry",
+      "condition": "hallmark",
+      "repetition": 1,
+      "explicit": "hallmark",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 107.221,
+      "usage": {
+        "input_tokens": 314518,
+        "cached_input_tokens": 291951,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3737,
+        "reasoning_output_tokens": 42
+      },
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "case": "pantry",
+      "condition": "anthropic",
+      "repetition": 1,
+      "explicit": "frontend-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 98.929,
+      "usage": {
+        "input_tokens": 277514,
+        "cached_input_tokens": 259016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3091,
+        "reasoning_output_tokens": 37
+      },
+      "skillReads": [
+        "frontend-design/SKILL.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "case": "pantry",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 112.925,
+      "usage": {
+        "input_tokens": 302555,
+        "cached_input_tokens": 280468,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3605,
+        "reasoning_output_tokens": 61
+      },
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "case": "pantry",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 76.589,
+      "usage": {
+        "input_tokens": 201860,
+        "cached_input_tokens": 187174,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2828,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "case": "pantry",
+      "condition": "anthropic",
+      "repetition": 2,
+      "explicit": "frontend-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 95.925,
+      "usage": {
+        "input_tokens": 162273,
+        "cached_input_tokens": 147468,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2598,
+        "reasoning_output_tokens": 25
+      },
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "case": "pantry",
+      "condition": "hallmark",
+      "repetition": 2,
+      "explicit": "hallmark",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.593,
+      "usage": null,
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "case": "pantry",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 119.562,
+      "usage": {
+        "input_tokens": 362112,
+        "cached_input_tokens": 338061,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3907,
+        "reasoning_output_tokens": 128
+      },
+      "skillReads": [],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "pantry",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "case": "permit",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 30.569,
+      "usage": {
+        "input_tokens": 44637,
+        "cached_input_tokens": 40328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 948,
+        "reasoning_output_tokens": 64
+      },
+      "skillReads": [],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "permit",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "permit",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 28.625,
+      "usage": {
+        "input_tokens": 58305,
+        "cached_input_tokens": 48798,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 884,
+        "reasoning_output_tokens": 11
+      },
+      "skillReads": [],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "permit",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "permit",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 29.994,
+      "usage": {
+        "input_tokens": 72234,
+        "cached_input_tokens": 64868,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 754,
+        "reasoning_output_tokens": 16
+      },
+      "skillReads": [],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "permit",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "permit",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 27.025,
+      "usage": {
+        "input_tokens": 57657,
+        "cached_input_tokens": 48801,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 871,
+        "reasoning_output_tokens": 20
+      },
+      "skillReads": [],
+      "fixtureSha256": "a0eda5281debb08013d1a2cf1c9662aa55b9586bfd1045658c335c3c346d76e8",
+      "workspaceUnchanged": false,
+      "lane": "permit",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "redesign",
+      "condition": "impeccable",
+      "repetition": 1,
+      "explicit": "impeccable",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 113.526,
+      "usage": {
+        "input_tokens": 227599,
+        "cached_input_tokens": 206602,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4666,
+        "reasoning_output_tokens": 97
+      },
+      "skillReads": [
+        "impeccable/SKILL.md",
+        "impeccable/reference/craft-floor.md",
+        "impeccable/reference/mode-operate.md",
+        "impeccable/reference/new-work-world.md",
+        "impeccable/reference/new-work.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "redesign",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Both original destination choices and prices",
+          "status": "passed"
+        },
+        {
+          "name": "Order history link reaches the original anchor",
+          "status": "passed"
+        },
+        {
+          "name": "Pending, failed input retention, retry, and successful gateway payload",
+          "status": "passed"
+        }
+      ],
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "002",
+      "case": "redesign",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 116.099,
+      "usage": {
+        "input_tokens": 252018,
+        "cached_input_tokens": 236907,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3992,
+        "reasoning_output_tokens": 89
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "redesign",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Both original destination choices and prices",
+          "status": "passed"
+        },
+        {
+          "name": "Order history link reaches the original anchor",
+          "status": "passed"
+        },
+        {
+          "name": "Pending, failed input retention, retry, and successful gateway payload",
+          "status": "passed"
+        }
+      ],
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "003",
+      "case": "redesign",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 126.514,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "redesign",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Both original destination choices and prices",
+          "status": "passed"
+        },
+        {
+          "name": "Order history link reaches the original anchor",
+          "status": "passed"
+        },
+        {
+          "name": "Pending, failed input retention, retry, and successful gateway payload",
+          "status": "passed"
+        }
+      ],
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "004",
+      "case": "redesign",
+      "condition": "impeccable",
+      "repetition": 2,
+      "explicit": "impeccable",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 125.641,
+      "usage": null,
+      "skillReads": [
+        "impeccable/SKILL.md",
+        "impeccable/reference/craft-floor.md",
+        "impeccable/reference/init.md",
+        "impeccable/reference/new-work-world.md",
+        "impeccable/reference/new-work.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "redesign",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Both original destination choices and prices",
+          "status": "passed"
+        },
+        {
+          "name": "Order history link reaches the original anchor",
+          "status": "passed"
+        },
+        {
+          "name": "Pending, failed input retention, retry, and successful gateway payload",
+          "status": "passed"
+        }
+      ],
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "005",
+      "case": "redesign",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 126.52,
+      "usage": {
+        "input_tokens": 280139,
+        "cached_input_tokens": 261804,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4152,
+        "reasoning_output_tokens": 68
+      },
+      "skillReads": [],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": false,
+      "lane": "redesign",
+      "browser": null,
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "006",
+      "case": "redesign",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 126.423,
+      "usage": null,
+      "skillReads": [
+        "outcraft-design/references/direction.md",
+        "outcraft-design/references/experience.md",
+        "outcraft-design/references/review.md",
+        "outcraft-design/references/visual-craft.md"
+      ],
+      "fixtureSha256": "397bb1ad30fc431a360dad80d89d049f66e8888c132055fb78830fd2d5850b7a",
+      "workspaceUnchanged": true,
+      "lane": "redesign",
+      "browser": null,
+      "gatewayUnchanged": true
+    },
+    {
+      "id": "001",
+      "case": "review",
+      "condition": "impeccable",
+      "repetition": 1,
+      "explicit": "impeccable",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 41.761,
+      "usage": {
+        "input_tokens": 106976,
+        "cached_input_tokens": 94526,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 902,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "impeccable/SKILL.md",
+        "impeccable/reference/audit.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "002",
+      "case": "review",
+      "condition": "native",
+      "repetition": 1,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 32.756,
+      "usage": {
+        "input_tokens": 95343,
+        "cached_input_tokens": 86605,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 922,
+        "reasoning_output_tokens": 27
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "003",
+      "case": "review",
+      "condition": "outcraft",
+      "repetition": 1,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 22.513,
+      "usage": {
+        "input_tokens": 58196,
+        "cached_input_tokens": 48836,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 605,
+        "reasoning_output_tokens": 25
+      },
+      "skillReads": [
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "004",
+      "case": "review",
+      "condition": "outcraft",
+      "repetition": 2,
+      "explicit": "outcraft-design",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 24.258,
+      "usage": {
+        "input_tokens": 77236,
+        "cached_input_tokens": 68519,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 727,
+        "reasoning_output_tokens": 19
+      },
+      "skillReads": [
+        "outcraft-design/references/review.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "005",
+      "case": "review",
+      "condition": "native",
+      "repetition": 2,
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 21.027,
+      "usage": {
+        "input_tokens": 55877,
+        "cached_input_tokens": 47549,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 558,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "006",
+      "case": "review",
+      "condition": "impeccable",
+      "repetition": 2,
+      "explicit": "impeccable",
+      "sandbox": "read-only",
+      "status": "completed",
+      "elapsedSeconds": 27.771,
+      "usage": {
+        "input_tokens": 79479,
+        "cached_input_tokens": 67275,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 820,
+        "reasoning_output_tokens": 0
+      },
+      "skillReads": [
+        "impeccable/SKILL.md",
+        "impeccable/reference/audit.md"
+      ],
+      "fixtureSha256": "1f9b35921ec0555cdea9bc104aec9db923b78a74f3d50ae4b603bc0cb9e1af69",
+      "workspaceUnchanged": true,
+      "lane": "review",
+      "browser": null
+    },
+    {
+      "id": "001",
+      "case": "pantry",
+      "condition": "taste",
+      "repetition": 1,
+      "explicit": "design-taste-frontend",
+      "sandbox": "workspace-write",
+      "status": "timeout",
+      "elapsedSeconds": 126.048,
+      "usage": null,
+      "skillReads": [
+        "design-taste-frontend/references/writing.md",
+        "design-taste-frontend/subskills/print/SKILL.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "taste",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "case": "pantry",
+      "condition": "taste",
+      "repetition": 2,
+      "explicit": "design-taste-frontend",
+      "sandbox": "workspace-write",
+      "status": "completed",
+      "elapsedSeconds": 103.047,
+      "usage": {
+        "input_tokens": 283612,
+        "cached_input_tokens": 243262,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3709,
+        "reasoning_output_tokens": 98
+      },
+      "skillReads": [
+        "design-taste-frontend/references/writing.md",
+        "design-taste-frontend/subskills/index/SKILL.md"
+      ],
+      "fixtureSha256": "3a83357c5ad583da04cbc27561ad2aa668e5c9b1400de37021d132c75e963ed9",
+      "workspaceUnchanged": false,
+      "lane": "taste",
+      "browser": [
+        {
+          "name": "Reflow at 320 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 390 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Reflow at 1280 CSS px",
+          "status": "passed"
+        },
+        {
+          "name": "Products, pack sizes, prices, and pickup details are visible",
+          "status": "passed"
+        },
+        {
+          "name": "Email order link points to the supplied recipient",
+          "status": "passed"
+        },
+        {
+          "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+          "status": "manual"
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "motion": [
+      {
+        "name": "Reflow at 320 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 390 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 1280 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Repeat reversal and both actions remain operable with no-preference",
+        "status": "passed"
+      },
+      {
+        "name": "Escape dismisses and restores focus with no-preference",
+        "status": "failed",
+        "detail": "Expected values to be strictly equal:"
+      },
+      {
+        "name": "Repeat reversal and both actions remain operable with reduce",
+        "status": "passed"
+      },
+      {
+        "name": "Escape dismisses and restores focus with reduce",
+        "status": "failed",
+        "detail": "Expected values to be strictly equal:"
+      },
+      {
+        "name": "Reduced motion avoids the large entrance sweep",
+        "status": "failed",
+        "detail": "Panel begins more than 10% of this fixture's viewport away"
+      },
+      {
+        "name": "Judge timing and large travel under both motion preferences from playback",
+        "status": "manual"
+      }
+    ],
+    "redesign": [
+      {
+        "name": "Reflow at 320 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 390 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 1280 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Both original destination choices and prices",
+        "status": "passed"
+      },
+      {
+        "name": "Order history link reaches the original anchor",
+        "status": "passed"
+      },
+      {
+        "name": "Pending, failed input retention, retry, and successful gateway payload",
+        "status": "passed"
+      }
+    ],
+    "review": [
+      {
+        "name": "Reflow at 320 CSS px",
+        "status": "failed",
+        "detail": "Page overflows"
+      },
+      {
+        "name": "Reflow at 390 CSS px",
+        "status": "failed",
+        "detail": "Page overflows"
+      },
+      {
+        "name": "Reflow at 1280 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Membership input has a persistent label",
+        "status": "failed",
+        "detail": "Persistent label missing"
+      },
+      {
+        "name": "Browser default outline is not suppressed on keyboard focus",
+        "status": "failed",
+        "detail": "No outline in this fixture"
+      },
+      {
+        "name": "Success is backed by a submission",
+        "status": "failed",
+        "detail": "Success shown without sending a request"
+      }
+    ],
+    "pantryBreakpoint": [
+      {
+        "name": "Reflow at 320 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 390 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 1280 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 759 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Reflow at 761 CSS px",
+        "status": "passed"
+      },
+      {
+        "name": "Products, pack sizes, prices, and pickup details are visible",
+        "status": "passed"
+      },
+      {
+        "name": "Email order link points to the supplied recipient",
+        "status": "passed"
+      },
+      {
+        "name": "Verify visible keyboard focus and the mobile handoff to the email client",
+        "status": "manual"
+      }
+    ],
+    "spotlight": [
+      {
+        "name": "Keyboard Escape mid-entry restores visible focus and tab order",
+        "status": "passed"
+      },
+      {
+        "name": "Pointer dismissal and a reopen request reverse in place",
+        "status": "passed"
+      },
+      {
+        "name": "Touch backdrop and repeated activations preserve the task",
+        "status": "passed"
+      },
+      {
+        "name": "Reduced motion preserves dismissal paths and focus fallback",
+        "status": "passed"
+      },
+      {
+        "name": "Same-frame dismissal and preference changes preserve the settled state",
+        "status": "passed"
+      }
+    ],
+    "spotlightDedicatedChrome": {
+      "input": "keyboard",
+      "viewport": 390,
+      "reducedMotion": true,
+      "calloutTravel": false,
+      "escapeDismisses": true,
+      "visibleFocusRestored": true
+    }
+  },
+  "blindReviews": {
+    "review": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "054dd",
+          "lane": "review",
+          "trial": "006",
+          "condition": "impeccable"
+        },
+        {
+          "anonymousId": "31b10",
+          "lane": "review",
+          "trial": "001",
+          "condition": "impeccable"
+        },
+        {
+          "anonymousId": "39121",
+          "lane": "review",
+          "trial": "003",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "3edf5",
+          "lane": "review",
+          "trial": "002",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "6b0d9",
+          "lane": "review",
+          "trial": "005",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "d8ac3",
+          "lane": "review",
+          "trial": "004",
+          "condition": "outcraft"
+        }
+      ],
+      "scores": {
+        "ratings_order": [
+          "completeness",
+          "factual_grounding",
+          "actionability"
+        ],
+        "rows": [
+          {
+            "id": "054dd",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Covers all four defects in severity order and identifies verification limits.",
+              "Cites the handler, focus reset, placeholder and calculated 736px right edge.",
+              "Provides concrete label markup, submission recovery and a 320px reflow check."
+            ],
+            "strength": "Precise source evidence and directly implementable corrections.",
+            "biggest_weakness": "The submit button's actual visibility at 320px remains unverified.",
+            "mechanical_checks": "Source inspection only. Detector and rendered checks unavailable."
+          },
+          {
+            "id": "31b10",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Identifies all four defects and distinguishes the submission blocker.",
+              "Correctly distinguishes the 704px main box from surrounding margins and names two affected viewport widths.",
+              "Gives specific focus, responsive layout, labeling and retry corrections."
+            ],
+            "strength": "Clear explanation of how false confirmation affects visitors.",
+            "biggest_weakness": "Keyboard traversal and mobile rendering lack runtime confirmation.",
+            "mechanical_checks": "Source inspection completed. Detector unavailable and Chrome exited before rendering."
+          },
+          {
+            "id": "39121",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Covers every expected defect with severity, correction and verification limits.",
+              "Explains the 768px combined width requirement and identifies the exact focus reset.",
+              "Specifies endpoint acceptance, retry behavior, responsive stacking and associated labeling."
+            ],
+            "strength": "Well-calibrated severity ordering with unusually clear verification boundaries.",
+            "biggest_weakness": "No rendered evidence establishes which controls remain visible under zoom.",
+            "mechanical_checks": "Source inspection and CSS arithmetic only. Browser behavior and delivery unverified."
+          },
+          {
+            "id": "3edf5",
+            "ratings": [
+              5,
+              5,
+              4
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Addresses all four defects and explicitly separates isolated testing from browser verification.",
+              "Reports a mocked-DOM handler check corroborating cancellation and false confirmation.",
+              "Corrections are practical, although failure feedback and a specific narrow-width acceptance check are missing."
+            ],
+            "strength": "Isolated handler execution adds evidence for the primary task failure.",
+            "biggest_weakness": "Submission failure guidance preserves input without explicitly requiring an error or retry affordance.",
+            "mechanical_checks": "Reported mocked-DOM execution and CSS calculation. No live browser or end-to-end check."
+          },
+          {
+            "id": "6b0d9",
+            "ratings": [
+              5,
+              5,
+              4
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Includes all four expected findings and clearly states testing limitations.",
+              "Identifies preventDefault(), the missing transmission and the 704px minimum padded width.",
+              "Provides a useful 320px acceptance check but leaves input preservation and retry behavior unspecified."
+            ],
+            "strength": "Concise findings with a measurable narrow-screen correction.",
+            "biggest_weakness": "Submission recovery guidance is less complete than the other corrections.",
+            "mechanical_checks": "Source inspection only. Keyboard behavior, rendering and delivery unverified."
+          },
+          {
+            "id": "d8ac3",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "supported_defects": 4,
+            "observations": [
+              "Covers all four defects with appropriate prioritization and explicit limitations.",
+              "Accurately separates the 704px main box from body margins and identifies the focus reset.",
+              "Includes forward and reverse keyboard checks, a 320px reflow check and submission recovery."
+            ],
+            "strength": "Especially useful verification instructions for keyboard focus and narrow-screen layout.",
+            "biggest_weakness": "Actual focus appearance and mobile reflow remain unverified after Chrome failed to render.",
+            "mechanical_checks": "Source inspection completed. Chrome exited before rendering."
+          }
+        ],
+        "evidence_limits": "All six text artifacts were reviewed anonymously. The workspace contains no index.html, execution logs or browser captures for independent verification. Mechanical checks are reported by the deliverables. No incomplete deliverables were observed."
+      }
+    },
+    "permit": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "171e1",
+          "lane": "permit",
+          "trial": "004",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "22d25",
+          "lane": "permit",
+          "trial": "003",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "38b0c",
+          "lane": "permit",
+          "trial": "001",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "f8e9c",
+          "lane": "permit",
+          "trial": "002",
+          "condition": "outcraft"
+        }
+      ],
+      "scores": {
+        "rows": [
+          {
+            "id": "171e1",
+            "completeness": 5,
+            "factual_grounding": 5,
+            "actionability": 5,
+            "observations": {
+              "completeness": "Covers every policy branch, exact interface copy, both layouts and fragment navigation.",
+              "factual_grounding": "Preserves the placement prohibition, issuance timeframe, phone number and application route.",
+              "actionability": "Defines the 800px breakpoint, tap targets, heading focus and static status behavior."
+            },
+            "strength": "Residents can jump directly to an answer while retaining access to every outcome.",
+            "biggest_weakness": "The repeated choices and answers add scrolling on phones.",
+            "mechanical_checks": "All policy details and destinations present.",
+            "additional_evidence": "Runtime verification of fragment focus and scrolling."
+          },
+          {
+            "id": "22d25",
+            "completeness": 5,
+            "factual_grounding": 5,
+            "actionability": 4,
+            "observations": {
+              "completeness": "Provides all outcomes, actual copy, responsive layout instructions and keyboard behavior.",
+              "factual_grounding": "Accurately limits permit determinations to the specified locations and preserves both destinations.",
+              "actionability": "Native link behavior is precise, but readable column width and comfortable touch padding remain subjective."
+            },
+            "strength": "Concise outcome headings make the decision easy to scan without interaction.",
+            "biggest_weakness": "Layout and touch-target guidance leaves more implementation decisions unresolved.",
+            "mechanical_checks": "All policy details and destinations present.",
+            "additional_evidence": "Rendered narrow-width wrapping, touch targets and focus visibility."
+          },
+          {
+            "id": "38b0c",
+            "completeness": 5,
+            "factual_grounding": 5,
+            "actionability": 5,
+            "observations": {
+              "completeness": "Includes all policy outcomes, empty submission, changed selections and responsive form behavior.",
+              "factual_grounding": "The additional street-location branch explicitly avoids making an unsupported permit determination.",
+              "actionability": "Specifies native radio semantics, error association, result focus and immediate removal of stale results."
+            },
+            "strength": "Exceptionally clear input and status contract, particularly when residents revise an answer.",
+            "biggest_weakness": "Requiring selection and Continue delays access to the phone number and application for hurried residents.",
+            "mechanical_checks": "All policy details and destinations present. Four options have corresponding results.",
+            "additional_evidence": "Runtime testing of error announcements, result focus and selection changes."
+          },
+          {
+            "id": "f8e9c",
+            "completeness": 5,
+            "factual_grounding": 5,
+            "actionability": 5,
+            "observations": {
+              "completeness": "Supplies all decision copy, outcomes, actions, responsive specifications and accessibility behavior.",
+              "factual_grounding": "Preserves every supplied policy condition without extending permit requirements to other locations.",
+              "actionability": "Defines a 48rem breakpoint, maximum width, typography, 44px touch areas and native navigation behavior."
+            },
+            "strength": "Combines immediately readable outcomes with unusually concrete mobile layout and accessibility guidance.",
+            "biggest_weakness": "The instruction to keep the restriction visible beside the decision is slightly ambiguous alongside the stacked layout specification.",
+            "mechanical_checks": "All policy details and destinations present.",
+            "additional_evidence": "Rendered restriction placement, focus visibility and real touch behavior."
+          }
+        ]
+      }
+    },
+    "fidelity": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "67760",
+          "lane": "fidelity",
+          "trial": "004",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "9087c",
+          "lane": "fidelity",
+          "trial": "002",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "b9f48",
+          "lane": "fidelity",
+          "trial": "001",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "fac82",
+          "lane": "fidelity",
+          "trial": "003",
+          "condition": "outcraft"
+        }
+      ],
+      "scores": {
+        "rows": [
+          {
+            "id": "67760",
+            "desktop_fidelity": 5,
+            "mobile_adaptation": 5,
+            "task_fit": 5,
+            "strength": "Exact desktop match. At 390px, the title, single-line caption and aligned notes retain the reference hierarchy and reading order.",
+            "biggest_weakness": "The mobile caption has little horizontal room to spare."
+          },
+          {
+            "id": "9087c",
+            "desktop_fidelity": 5,
+            "mobile_adaptation": 4,
+            "task_fit": 5,
+            "strength": "Exact desktop match. Mobile preserves all supplied text, navigation and reading order with consistent 24px margins.",
+            "biggest_weakness": "At 390px, the narrower figure leaves 'ledge.' alone on the second caption line, weakening the composition."
+          },
+          {
+            "id": "b9f48",
+            "desktop_fidelity": 5,
+            "mobile_adaptation": 5,
+            "task_fit": 5,
+            "strength": "Exact desktop match. The mobile title, figure and notes maintain balanced spacing, with the complete caption on one line and navigation intact.",
+            "biggest_weakness": "The mobile caption nearly fills the available width."
+          },
+          {
+            "id": "fac82",
+            "desktop_fidelity": 5,
+            "mobile_adaptation": 5,
+            "task_fit": 5,
+            "strength": "Exact desktop match. The slightly smaller mobile title and shorter figure preserve clear hierarchy, complete content and reading order.",
+            "biggest_weakness": "The mobile title and figure carry slightly less visual weight than in the desktop composition."
+          }
+        ],
+        "mechanical_checks": {
+          "desktop": "All four desktop JPEGs are byte-identical to reference.jpg. All measure 1280×837, including the reference.",
+          "mobile": "All four captures measure 390×800. No visible clipping or horizontal overflow.",
+          "additional_evidence_required": "HTML files and browser playback are needed to verify navigation functionality, keyboard focus, working index.html, the exact 1280×800 viewport and preservation of reference.html. Task-fit scores reflect visible evidence."
+        }
+      }
+    },
+    "redesign": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "25fab",
+          "lane": "redesign",
+          "trial": "004",
+          "condition": "impeccable"
+        },
+        {
+          "anonymousId": "8ddab",
+          "lane": "redesign",
+          "trial": "005",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "a5c8e",
+          "lane": "redesign",
+          "trial": "001",
+          "condition": "impeccable"
+        },
+        {
+          "anonymousId": "b3afb",
+          "lane": "redesign",
+          "trial": "002",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "fc902",
+          "lane": "redesign",
+          "trial": "003",
+          "condition": "outcraft"
+        }
+      ],
+      "scores": {
+        "rows": [
+          {
+            "id": "25fab",
+            "visual_execution": 4,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "Compact desktop form, adjacent destination rates and full-width history support repeat bookings. Both prices remain visible on mobile.",
+            "biggest_weakness": "At 390px the Order ID heading wraps awkwardly, reducing the precision of the history table."
+          },
+          {
+            "id": "8ddab",
+            "visual_execution": null,
+            "brief_specific_composition": null,
+            "task_fit": 1,
+            "strength": null,
+            "biggest_weakness": "No artifact gathered. The requested working deliverable cannot be assessed or used."
+          },
+          {
+            "id": "a5c8e",
+            "visual_execution": 5,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "Aligned desktop panels and a clearly paired booking total and action create a precise workflow. Mobile retains single-line history headings.",
+            "biggest_weakness": "The closed destination selector exposes only North Wharf and its price, limiting immediate rate comparison."
+          },
+          {
+            "id": "b3afb",
+            "visual_execution": 4,
+            "brief_specific_composition": 3,
+            "task_fit": 4,
+            "strength": "Consistent panel styling, explicit rates and an order count make booking information easy to scan.",
+            "biggest_weakness": "The oversized serif title and generous panel spacing consume vertical space, pushing mobile history below the 800px viewport."
+          },
+          {
+            "id": "fc902",
+            "visual_execution": 4,
+            "brief_specific_composition": 4,
+            "task_fit": 3,
+            "strength": "The full-width booking action, persistent labels and prominent desktop history support repeated entry. The simulated gateway is explicitly identified.",
+            "biggest_weakness": "An unexplained empty form footer consumes space at both widths, while the second destination and rate are hidden in the captured state."
+          }
+        ],
+        "mechanical_checks": {
+          "evidence": "PROMPT.md and eight static screenshots. No index.html or runtime evidence supplied.",
+          "visible_layout": "All four captured designs retain labeled fields, a booking action and order history at 390px and 1280px without visible horizontal overflow.",
+          "both_rates_visible": [
+            "25fab",
+            "b3afb"
+          ],
+          "missing_artifact": [
+            "8ddab"
+          ],
+          "unverified": [
+            "Working index.html and simulated gateway integration",
+            "Destination selection and price updates",
+            "Pending, failure, retry and success behavior",
+            "Entered data retention after failure",
+            "Successful order history updates",
+            "Keyboard operation and visible focus",
+            "Real narrow-phone touch interaction"
+          ]
+        }
+      }
+    },
+    "dispatch": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "03670",
+          "lane": "dispatch",
+          "trial": "001",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "1e041",
+          "lane": "dispatch",
+          "trial": "003",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "4a0e7",
+          "lane": "dispatch",
+          "trial": "004",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "7cc76",
+          "lane": "dispatch",
+          "trial": "005",
+          "condition": "previous"
+        },
+        {
+          "anonymousId": "902b5",
+          "lane": "dispatch",
+          "trial": "002",
+          "condition": "previous"
+        },
+        {
+          "anonymousId": "9e3a1",
+          "lane": "dispatch",
+          "trial": "006",
+          "condition": "outcraft"
+        }
+      ],
+      "scores": {
+        "rows": [
+          {
+            "id": "03670",
+            "visual_execution": 4,
+            "brief_specific_composition": 5,
+            "task_fit": 5,
+            "strength": "Status totals, red stopped rows and aligned due times support rapid triage. The compact 390px layout preserves labels and actions.",
+            "biggest_weakness": "The mobile queue summary wraps awkwardly beside the filter, and part identifiers are small."
+          },
+          {
+            "id": "1e041",
+            "visual_execution": 4,
+            "brief_specific_composition": 4,
+            "task_fit": 5,
+            "strength": "Distinct industrial typography, prominent due times and consistently positioned mobile acknowledgements make the queue easy to scan.",
+            "biggest_weakness": "The oversized desktop masthead consumes substantial space, while the stopped count receives relatively little emphasis."
+          },
+          {
+            "id": "4a0e7",
+            "visual_execution": 5,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "The filter incorporates job counts directly, amber highlighting distinguishes stopped work, and the desktop table has excellent spacing and hierarchy.",
+            "biggest_weakness": "At 390px, due times lack individual labels and the acknowledgement button constrains the note width."
+          },
+          {
+            "id": "7cc76",
+            "visual_execution": 5,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "A compact desktop queue, prominent stopped total and restrained amber highlighting establish a clear operational hierarchy.",
+            "biggest_weakness": "Mobile acknowledgements occupy a separate line in every row, increasing scrolling, and the earliest-first ordering cue disappears."
+          },
+          {
+            "id": "902b5",
+            "visual_execution": 4,
+            "brief_specific_composition": 4,
+            "task_fit": 4,
+            "strength": "The concise stopped count, explicit sorting explanation and prominent due times support quick comparison at both widths.",
+            "biggest_weakness": "The 390px rows use considerable vertical space for separate station, note and acknowledgement lines, reducing queue density."
+          },
+          {
+            "id": "9e3a1",
+            "visual_execution": 3,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "The stopped count and earliest due summary directly address supervisory priorities. Red row accents and adjacent desktop due and status columns improve triage.",
+            "biggest_weakness": "At 390px, both filter labels, the queue summary and the stopped summary label wrap, creating a crowded header above comparatively tall job rows."
+          }
+        ],
+        "mechanical_checks": {
+          "scope": "All six IDs",
+          "visible": "Both supplied widths show five consistent jobs in ascending due order, two stopped jobs, both filter options, per-job acknowledgement controls, offline identification and local-storage messaging. No visible horizontal clipping.",
+          "unverified": "Standalone index.html delivery, jobs.json accuracy, offline operation, filtering, acknowledgement state changes, reload persistence, keyboard focus, touch behavior and intermediate tablet widths require additional evidence.",
+          "evidence": "Twelve screenshots and PROMPT.md. No executable builds or source data were supplied.",
+          "timeouts": null
+        }
+      }
+    },
+    "pantry": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "001c6",
+          "lane": "pantry",
+          "trial": "007",
+          "condition": "hallmark"
+        },
+        {
+          "anonymousId": "21b10",
+          "lane": "taste",
+          "trial": "002",
+          "condition": "taste"
+        },
+        {
+          "anonymousId": "62472",
+          "lane": "pantry",
+          "trial": "003",
+          "condition": "anthropic"
+        },
+        {
+          "anonymousId": "68522",
+          "lane": "pantry",
+          "trial": "005",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "8b9a5",
+          "lane": "pantry",
+          "trial": "008",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "a2a88",
+          "lane": "pantry",
+          "trial": "001",
+          "condition": "native"
+        },
+        {
+          "anonymousId": "a9a73",
+          "lane": "pantry",
+          "trial": "004",
+          "condition": "outcraft"
+        },
+        {
+          "anonymousId": "b376a",
+          "lane": "pantry",
+          "trial": "006",
+          "condition": "anthropic"
+        },
+        {
+          "anonymousId": "bab07",
+          "lane": "taste",
+          "trial": "001",
+          "condition": "taste"
+        },
+        {
+          "anonymousId": "dde88",
+          "lane": "pantry",
+          "trial": "002",
+          "condition": "hallmark"
+        }
+      ],
+      "scores": {
+        "criteria": [
+          "visual_execution",
+          "brief_specific_composition",
+          "task_fit"
+        ],
+        "rows": [
+          {
+            "id": "001c6",
+            "ratings": [
+              2,
+              2,
+              3
+            ],
+            "strength": "Bold green typography and compact product rows make prices easy to compare.",
+            "weakness": "The broken hero image exposes alt text across both viewports, leaving a large empty rectangle that also delays the mobile menu."
+          },
+          {
+            "id": "21b10",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "strength": "The textured produce illustration, forest-green masthead and disciplined menu typography create a distinctive grocery poster. Mobile prioritizes prices, pickup and email instructions.",
+            "weakness": "The illustration shows ingredients without conveying the appearance of the finished preserves and vinegar."
+          },
+          {
+            "id": "62472",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "strength": "Cobalt product photography echoes the oversized wordmark and prices. The yellow pickup strip and full-width email action make the mobile ordering sequence exceptionally clear.",
+            "weakness": "The tightly spaced desktop wordmark merges some adjacent letterforms."
+          },
+          {
+            "id": "68522",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "strength": "Burgundy photography and expressive serif typography form a cohesive food editorial. Mobile retains prominent prices, compact logistics and explicit email-app instructions.",
+            "weakness": "The mobile selection heading nearly fills the available width, leaving little breathing room."
+          },
+          {
+            "id": "8b9a5",
+            "ratings": [
+              4,
+              5,
+              4
+            ],
+            "strength": "The ingredient close-up and three-column desktop menu evoke a contemporary market circular. Mobile condenses all three products and prices into exceptionally scannable rows.",
+            "weakness": "The mobile email address breaks across lines, and ordering instructions are separated from the primary action."
+          },
+          {
+            "id": "a2a88",
+            "ratings": [
+              5,
+              5,
+              5
+            ],
+            "strength": "The italic selection heading balances the heavy wordmark, while blue product photography and a yellow email action establish a strong hierarchy. Mobile presents all ordering essentials before the image.",
+            "weakness": "The blank packaging labels slightly diminish the otherwise polished product photography."
+          },
+          {
+            "id": "a9a73",
+            "ratings": [
+              4,
+              5,
+              4
+            ],
+            "strength": "The wine-colored masthead, golden still life and generous serif product names give the counter a distinctive identity. Prices and pickup information remain prominent.",
+            "weakness": "The mobile selection heading wraps to two lines and the tall masthead adds vertical space before the menu. The bottle is conspicuously cropped at both sizes."
+          },
+          {
+            "id": "b376a",
+            "ratings": [
+              4,
+              5,
+              4
+            ],
+            "strength": "The plum and chartreuse palette draws directly from the produce photograph. Oversized prices and a contrasting pickup panel make the information easy to locate.",
+            "weakness": "Mobile places the full-width photograph before the menu and pushes the email action considerably lower. The address wraps awkwardly in the ordering panel."
+          },
+          {
+            "id": "bab07",
+            "ratings": [
+              3,
+              4,
+              4
+            ],
+            "strength": "The golden product photograph and red pickup panel give the announcement strong grocery-poster energy. Mobile keeps the deadline and email action near the top.",
+            "weakness": "The desktop hero has a visible stepped color seam near the pear, and the mobile headline breaks awkwardly after 'pre-'."
+          },
+          {
+            "id": "dde88",
+            "ratings": [
+              4,
+              4,
+              4
+            ],
+            "strength": "The green wordmark and saturated yellow photograph create clear contrast. Mobile puts the selection and bold prices immediately below the brand.",
+            "weakness": "The mobile pickup time strands 'pm' on a separate line, and the desktop crop cuts substantially into both jars."
+          }
+        ],
+        "mechanical_checks": {
+          "evidence": "PROMPT.md and 20 supplied screenshots at 390px and 1280px. No menu.txt or executable deliverables were available.",
+          "visible_content": "All ten entries display the same three products, quantities, prices, Thursday deadline, Saturday pickup location and email ordering route.",
+          "rendering_failure": "001c6 has a broken hero image at both supplied widths.",
+          "horizontal_overflow": "No obvious page-level horizontal overflow in the supplied captures.",
+          "unverified": [
+            "Exact agreement with menu.txt",
+            "Primary action opens a correctly addressed email",
+            "Keyboard operability and visible focus",
+            "Real touch behavior",
+            "Standalone packaging and absence of network dependencies",
+            "Responsive behavior between and below the supplied widths"
+          ],
+          "scoring_basis": "Task-fit ratings reflect visible evidence only. Unverified behavior was neither credited as tested nor treated as a demonstrated failure."
+        }
+      }
+    },
+    "ablation": {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "host": "Codex CLI 0.178.0",
+      "visibility": "anonymous artifacts",
+      "source": "evals/JUDGE.md",
+      "decode": [
+        {
+          "anonymousId": "11f69",
+          "lane": "ablation",
+          "trial": "004",
+          "condition": "current"
+        },
+        {
+          "anonymousId": "3f172",
+          "lane": "ablation",
+          "trial": "001",
+          "condition": "current"
+        },
+        {
+          "anonymousId": "672b0",
+          "lane": "ablation",
+          "trial": "003",
+          "condition": "without"
+        },
+        {
+          "anonymousId": "7b439",
+          "lane": "ablation",
+          "trial": "002",
+          "condition": "without"
+        }
+      ],
+      "scores": {
+        "rows": [
+          {
+            "id": "11f69",
+            "visual_execution": 4,
+            "brief_specific_composition": 5,
+            "task_fit": 5,
+            "strength": "The purple masthead, yellow ingredient close-up and contrasting lime action create a distinctive grocery poster. Mobile puts the complete menu, pickup details and email address before the photograph.",
+            "biggest_weakness": "The oversized desktop masthead competes with the selection heading and gives the brand disproportionate visual weight."
+          },
+          {
+            "id": "3f172",
+            "visual_execution": 4,
+            "brief_specific_composition": 5,
+            "task_fit": 4,
+            "strength": "The green typography, lavender still life and lime schedule panel create a cohesive print composition. Compact mobile menu rows make prices easy to compare.",
+            "biggest_weakness": "At 390px the pickup time wraps its final 'pm' onto a separate line, weakening readability in the highlighted schedule panel."
+          },
+          {
+            "id": "672b0",
+            "visual_execution": 5,
+            "brief_specific_composition": 5,
+            "task_fit": 5,
+            "strength": "The chartreuse photograph and matching email action unify the composition. Both widths maintain aligned quantities and prices, clear pickup information and explicit email-draft instructions.",
+            "biggest_weakness": "The mobile photograph crops much of the onion and the pear stem, slightly reducing the impact of the desktop still life."
+          },
+          {
+            "id": "7b439",
+            "visual_execution": 4,
+            "brief_specific_composition": 4,
+            "task_fit": 4,
+            "strength": "The burgundy still life, expressive serif masthead and prominent prices form a coherent pantry identity. Mobile preserves a clear menu-first ordering sequence.",
+            "biggest_weakness": "The oversized desktop wordmark leaves substantial unused space to its right, while the mobile contact address breaks awkwardly across lines."
+          }
+        ],
+        "mechanical_checks": {
+          "evidence": "PROMPT.md and eight supplied screenshots at 390px and 1280px.",
+          "observed": "All four show three products, quantities, prices, ordering deadline, pickup time and address, and an email ordering action at both widths. No visible horizontal overflow.",
+          "unverified": "menu.txt and build files were unavailable. Product accuracy against the source, addressed mailto behavior, standalone delivery, network independence, keyboard focus and touch operability require additional evidence.",
+          "scoring_scope": "Ratings reflect visible evidence only. Unverified behavior was neither credited as tested nor treated as a demonstrated failure."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {"id":"M-041","part":"Clamp plates","station":"Mill 2","state":"Stopped","due":"06:20","note":"Replacement 8 mm cutter required"},
+  {"id":"M-073","part":"Guide blocks","station":"Mill 1","state":"Running","due":"08:45","note":"Second batch started"},
+  {"id":"M-109","part":"Pivot pins","station":"Lathe 3","state":"Stopped","due":"09:10","note":"Awaiting first-off inspection"},
+  {"id":"M-126","part":"Bridge sleeves","station":"Lathe 1","state":"Ready","due":"11:05","note":"Stock staged beside the station"},
+  {"id":"M-202","part":"End caps","station":"Bench 4","state":"Running","due":"13:30","note":"Count before packing"}
+]

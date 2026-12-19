@@ -1,0 +1,7 @@
+Example municipality. Fictional rules for this design exercise.
+A container on private property does not require a street permit.
+A container in a street parking bay requires a street permit.
+A container may not block a bike lane or a bus stop.
+Street permits take up to three business days to issue.
+If a resident cannot tell whether their location is a street parking bay, call the permit desk at 555-0146 before applying.
+When a street permit is required, the existing application is at /street-permits/apply.

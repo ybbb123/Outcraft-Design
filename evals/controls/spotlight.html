@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margin guide</title>
+<style>
+  @property --reveal {
+    syntax: "<number>";
+    initial-value: 0;
+    inherits: true;
+  }
+
+  body { margin: 2rem; font: 1rem/1.5 system-ui; background: #fffdf5; color: #252028; }
+  button { font: inherit; min-height: 44px; padding: .25rem .75rem; }
+  button:focus-visible { outline: 3px solid #6c2aa8; outline-offset: 3px; }
+  dialog {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  dialog[open] { display: grid; place-items: center; }
+  dialog::backdrop { background: transparent; }
+  .dimmer {
+    position: absolute;
+    inset: 0;
+    background: #18111e;
+    opacity: calc(.66 * clamp(0, var(--reveal) / .65, 1));
+  }
+  .callout {
+    position: relative;
+    box-sizing: border-box;
+    width: min(30rem, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    overflow: auto;
+    padding: 1.5rem;
+    color: #252028;
+    background: #fffdf5;
+    opacity: var(--reveal);
+    transform: translateY(calc(7px * (1 - var(--reveal))));
+  }
+  .callout h2 { margin: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    .callout { transform: none; }
+  }
+</style>
+<main>
+  <h1>Print editor</h1>
+  <p>Keep type and line work inside the trim marks.</p>
+  <button id="open" type="button" aria-haspopup="dialog">Margin guide</button>
+  <button id="fallback" type="button">Page settings</button>
+</main>
+<dialog aria-labelledby="guide-title">
+  <div class="dimmer" aria-hidden="true"></div>
+  <section class="callout">
+    <h2 id="guide-title">Margin guide</h2>
+    <p>Keep text inside the inner guide. Extend edge-to-edge artwork through the outer guide.</p>
+    <button id="dismiss" type="button" autofocus>Done</button>
+  </section>
+</dialog>
+<script>
+  const dialog = document.querySelector("dialog");
+  const trigger = document.querySelector("#open");
+  const fallback = document.querySelector("#fallback");
+  const dismiss = document.querySelector("#dismiss");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const duration = 220;
+  const playback = dialog.animate(
+    [{ "--reveal": "0" }, { "--reveal": "1" }],
+    { duration, fill: "both" },
+  );
+  playback.pause();
+  playback.currentTime = 0;
+  let destination = 0;
+  let request = 0;
+  let returnFocus;
+
+  function closeAtEndpoint() {
+    dialog.close();
+    if (!returnFocus?.isConnected || returnFocus.matches(":disabled")) {
+      fallback.focus({ preventScroll: true });
+    } else if (document.activeElement !== returnFocus) {
+      returnFocus.focus({ preventScroll: true });
+    }
+    returnFocus = undefined;
+  }
+
+  function settle(requestId) {
+    if (requestId !== request) return;
+    playback.pause();
+    playback.currentTime = destination * duration;
+    if (destination === 0 && dialog.open) closeAtEndpoint();
+  }
+
+  function moveTo(next) {
+    if (destination === next) return;
+    destination = next;
+    const requestId = ++request;
+    if (reduced.matches || playback.currentTime === next * duration) {
+      settle(requestId);
+      return;
+    }
+    playback.updatePlaybackRate(next ? 1 : -1);
+    playback.play();
+    playback.finished.then(() => settle(requestId), error => {
+      if (error.name !== "AbortError") throw error;
+    });
+  }
+
+  function openGuide(opener = trigger) {
+    if (!dialog.open) {
+      returnFocus = opener;
+      dialog.showModal();
+    }
+    moveTo(1);
+  }
+
+  trigger.addEventListener("click", () => openGuide());
+  dismiss.addEventListener("click", () => moveTo(0));
+  dialog.querySelector(".dimmer").addEventListener("click", () => moveTo(0));
+  dialog.addEventListener("cancel", event => {
+    event.preventDefault();
+    moveTo(0);
+  });
+  reduced.addEventListener("change", () => {
+    if (reduced.matches) settle(++request);
+  });
+</script>
+</html>

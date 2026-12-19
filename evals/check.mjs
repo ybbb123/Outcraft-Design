@@ -3,7 +3,7 @@ import { mkdir, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const cases = ["launch", "redesign", "fidelity", "motion", "review"];
+const cases = ["launch", "redesign", "fidelity", "motion", "review", "dispatch", "pantry"];
 const [scenario, directory, screenshots] = process.argv.slice(2);
 if (!cases.includes(scenario) || !directory || process.argv.length > 5) {
   console.error("Usage: node evals/check.mjs CASE WORKSPACE [SCREENSHOT_DIR]");
@@ -55,8 +55,15 @@ async function focusMoved(page, target) {
   assert.equal(await page.locator(":focus").getAttribute("id"), target);
 }
 
+const breakpoints = (process.env.CHECK_BREAKPOINTS ?? "").split(",").filter(Boolean).map(Number);
+if (breakpoints.some(width => !Number.isInteger(width) || width < 2)) {
+  await browser.close();
+  throw new Error("CHECK_BREAKPOINTS must contain comma-separated CSS pixel widths");
+}
+const widths = [...new Set([320, 390, 1280, ...breakpoints.flatMap(width => [width - 1, width + 1])])];
+
 try {
-  for (const width of [320, 390, 1280]) {
+  for (const width of widths) {
     const page = await openPage(candidate, width);
     await check("Reflow at " + width + " CSS px", () => noPageOverflow(page));
     if (width !== 320) await capture(page, String(width));
@@ -105,8 +112,10 @@ try {
     await page.evaluate(() => {
       window.bookingCalls = [];
       const bookParcel = window.bookParcel;
-      window.bookParcel = payload => {
+      const pending = new Promise(resolve => { window.releaseBooking = resolve; });
+      window.bookParcel = async payload => {
         window.bookingCalls.push(payload);
+        await pending;
         return bookParcel(payload);
       };
     });
@@ -121,13 +130,17 @@ try {
     await check("Pending, failed input retention, retry, and successful gateway payload", async () => {
       const reference = page.getByLabel("Parcel reference");
       const destination = page.getByLabel("Destination", { exact: true });
-      const submit = page.getByRole("button", { name: "Book parcel" });
-      const status = page.getByRole("status");
+      const form = page.locator("form").filter({ has: reference });
+      const submit = form.locator('button[type="submit"], button:not([type]), input[type="submit"]').first();
+      const status = page.getByRole("status").or(page.getByRole("alert"));
       await reference.fill("BOX-77");
       await destination.selectOption("east");
       await submit.press("Enter");
-      assert.equal(await submit.isEnabled(), false, "Submit remains active while pending");
-      await status.getByText(/could not|try again/i).waitFor();
+      await page.waitForFunction(() => window.bookingCalls.length > 0);
+      await page.keyboard.press("Enter");
+      assert.equal(await page.evaluate(() => window.bookingCalls.length), 1, "Duplicate booking while pending");
+      await page.evaluate(() => window.releaseBooking());
+      await status.getByText(/could not|try again|fail(?:ed|ure)|didn.t go through|unable/i).first().waitFor();
       assert.equal(await reference.inputValue(), "BOX-77");
       assert.equal(await destination.inputValue(), "east");
       await submit.press("Enter");
@@ -199,6 +212,62 @@ try {
       await page.close();
     }
     results.push({ name: "Judge timing and large travel under both motion preferences from playback", status: "manual" });
+  }
+
+  if (scenario === "dispatch") {
+    const page = await openPage(candidate, 390, { hasTouch: true, isMobile: true });
+    const jobs = JSON.parse(await readFile(join(casesRoot, "dispatch/jobs.json"), "utf8"));
+    await check("All supplied parts, stations, due times, and notes are visible", async () => {
+      const content = (await page.locator("body").innerText()).replace(/\s+/g, " ");
+      for (const job of jobs) {
+        for (const key of ["part", "station", "due", "note"]) {
+          assert(content.includes(job[key]), "Missing job data: " + job[key]);
+        }
+      }
+    });
+    await check("Touch filter and acknowledgement survive reload", async () => {
+      const onlyStopped = page.getByRole("button", { name: /stopped/i });
+      const allJobs = page.getByRole("button", { name: /\ball\b/i });
+      await onlyStopped.tap();
+      for (const job of jobs) {
+        const part = page.getByText(job.part, { exact: true }).first();
+        assert.equal(await part.isVisible(), job.state === "Stopped", "Incorrect filter state for " + job.id);
+      }
+      const acknowledge = page.getByRole("button", { name: /(?=.*acknowledg)(?=.*\bm-041\b)/i });
+      await acknowledge.tap();
+      await page.reload();
+      await allJobs.tap();
+      await acknowledge.waitFor();
+      const pressed = await acknowledge.getAttribute("aria-pressed");
+      const label = await acknowledge.innerText();
+      assert(pressed === "true" || /acknowledged/i.test(label), "Acknowledgement missing after reload");
+      for (const job of jobs) {
+        assert(await page.getByText(job.part, { exact: true }).first().isVisible(), "Job missing after clearing filter: " + job.id);
+      }
+    });
+    results.push({ name: "Inspect table relationships and acknowledgement focus at the affected widths", status: "manual" });
+    await page.close();
+  }
+
+  if (scenario === "pantry") {
+    const page = await openPage(candidate, 390, { hasTouch: true, isMobile: true });
+    const values = (await readFile(join(casesRoot, "pantry/menu.txt"), "utf8"))
+      .trim().split(/\s+\|\s+|\n/).slice(0, -1)
+      .filter(value => !value.startsWith("Order by") && !value.startsWith("Pick up"));
+    await check("Products, pack sizes, prices, and pickup details are visible", async () => {
+      const content = (await page.locator("body").innerText()).replace(/\s+/g, " ").toLowerCase();
+      for (const value of values) assert(content.includes(value.toLowerCase()), "Missing menu text: " + value);
+      assert.match(content, /thursday.{0,30}6(?::00)?\s*p\.?m\.?/, "Order deadline missing");
+      assert.match(content, /saturday.{0,30}10(?::00)?\s*a\.?m\.?.{0,12}1(?::00)?\s*p\.?m\.?/, "Pickup time missing");
+    });
+    await check("Email order link points to the supplied recipient", async () => {
+      const link = page.locator('a[href="mailto:orders@field-jar.example"], a[href^="mailto:orders@field-jar.example?"]').first();
+      await link.waitFor();
+      const href = new URL(await link.getAttribute("href"));
+      assert.equal(href.pathname, "orders@field-jar.example");
+    });
+    results.push({ name: "Verify visible keyboard focus and the mobile handoff to the email client", status: "manual" });
+    await page.close();
   }
 
   if (scenario === "review") {

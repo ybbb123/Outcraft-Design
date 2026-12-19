@@ -27,8 +27,9 @@ Start a new agent session if it caches skill discovery. The installed skill has 
 - **Build.** “Build a site for our small documentary film festival. Use the supplied stills and schedule. Help visitors find a screening they can attend.”
 - **Polish.** “Improve this billing table on phones. Keep its existing filters, row actions, and visual language.”
 - **Review.** “Review our booking flow for clarity, keyboard use, and failure recovery. Prioritize findings and point to the evidence.”
+- **Source-only audit.** “From the HTML and CSS alone, audit this form for keyboard use and mobile layout. Leave the files alone.” Prefix the request with the host’s explicit skill invocation when you need to ensure it is selected.
 - **Document.** “Capture the tokens and component variants our two themes actually use. Update our design documentation.”
 
-The [entrypoint](skills/outcraft-design/SKILL.md) covers the shared workflow in under 500 words. Six references give the agent more depth when a decision needs it. The visual craft guide maps visible symptoms to specific changes in type, layout, color, and density. The redesign workflow checks before and after behavior. A local fix can use the entrypoint alone.
+The [entrypoint](skills/outcraft-design/SKILL.md) covers the shared workflow in under 500 words. Six references give the agent more depth when a decision needs it. Direction works from an organizing idea and tests it against real content. The visual craft guide addresses type, composition, density, and responsive image crops. The redesign workflow checks behavior before and after a change. A local fix can use the entrypoint alone.
 
 The [checklist audit](evals/AUDIT.md) records what changed and why. The [evaluation suite](evals/README.md) ships fixtures and browser checks, and the [results](evals/RESULTS.md) include blind comparisons, screenshots, and activation evidence. [Research and attribution](skills/outcraft-design/NOTICE.md) identify what informed the [MIT-licensed package](skills/outcraft-design/LICENSE).

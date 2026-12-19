@@ -4,7 +4,7 @@ Read the [checklist audit](AUDIT.md) and the [recorded results](RESULTS.md). Eve
 
 ## Replay a case
 
-Copy a case directory into a fresh workspace. Give the builder its `PROMPT.md` and the other files in that workspace. Keep the acceptance criteria and scores with the evaluator. A blank starting workspace for **launch** is intentional.
+Copy a case directory into a fresh workspace. Give the builder its `PROMPT.md` and the other files in that workspace. Keep the acceptance criteria and scores with the evaluator. Keep evaluation criteria and cross-condition artifacts outside each builder’s workspace. See the [leakage review](LEAKAGE.md) for how to use the historical launch and public regression cases.
 
 | Case | Starting material | Acceptance |
 | --- | --- | --- |
@@ -12,6 +12,9 @@ Copy a case directory into a fresh workspace. Give the builder its `PROMPT.md` a
 | [Redesign](cases/redesign/PROMPT.md) | Parcel booking form and offline gateway that fails the first call | Preserve destinations, prices, links, and gateway payload. Retain entries on failure, permit retry, avoid duplicate submit, and append the actual success to history. Judge quiet density independently. |
 | [Fidelity](cases/fidelity/PROMPT.md) | Approved executable visual specimen | At 1280 × 800, compare headline, plate, and notes against the reference. The checker uses 16 CSS px tolerance for the three position landmarks in this fixture. Compare typography, crop, and tonal relationships by eye. At phone widths, check reading order and navigation. |
 | [Motion](cases/motion/PROMPT.md) | Account panel with a long entrance and incomplete dismissal | Both actions still work through rapid changes. Escape dismisses and returns focus in both motion preferences. Compare recorded playback for continuity and reduced travel. |
+| [Dispatch](cases/dispatch/PROMPT.md) | Five shift-handoff jobs | Keep job and column relationships legible. Find stopped work, acknowledge locally, and verify persistence after reload. |
+| [Pantry](cases/pantry/PROMPT.md) | Products, prices, and pickup terms | Verify the supplied menu and addressed email. Judge expressive print composition alongside price legibility and quick phone access to pickup details. |
+| [Permit](cases/permit/PROMPT.md) | Fictional policy and application route | Score the spec on branch coverage, policy fidelity, actionable copy, responsive layout, and keyboard and status behavior. |
 | [Review](cases/review/PROMPT.md) | Static booking form with planted failures | Return findings on mobile overflow, suppressed focus, disappearing label, and a success message without a submission. Verify the fixture is byte-identical afterward. Keep unknown production behavior unverified. |
 
 The [browser checker](check.mjs) accepts local standalone HTML workspaces. It blocks external HTTP requests and produces JSON plus optional 390px and 1280px captures. The launch checks look for supplied program text and drive each day by keyboard. Inspect grouping, visible focus, and touch separately. Judge taste and broader WCAG conformance from their own evidence. For review outputs, run the checker on the supplied fixture and compare the findings separately.
@@ -24,7 +27,9 @@ export CHROME_PATH=/absolute/path/to/Chrome
 node evals/check.mjs redesign /path/to/trial /path/to/screenshots
 ```
 
-You can omit `CHROME_PATH` when Playwright's corresponding Chromium is already installed. Use the same browser version, OS, font set, and viewport when comparing renders. Store artifacts in separate per-run directories.
+Set `CHECK_BREAKPOINTS` to the affected layout widths in CSS pixels, for example `680,920`, to probe one pixel on each side alongside the standard widths. Replay the [spotlight control](controls/spotlight.html) with `node evals/controls/check-spotlight.mjs` and the same browser configuration. The control illustrates the motion reference and stays outside the comparison briefs.
+
+The standalone checker starts its own browser. In environments that supply a dedicated CDP endpoint, run equivalent checks against the existing browser with the configured Agent Browser or DevTools client. You can omit `CHROME_PATH` when Playwright's corresponding Chromium is already installed. Use the same browser version, OS, font set, and viewport when comparing renders. Store artifacts in separate per-run directories.
 
 ### Check the checker
 
@@ -35,16 +40,48 @@ You can omit `CHROME_PATH` when Playwright's corresponding Chromium is already i
 
 ## Run a comparison
 
-1. Pin the package revision for each condition. Include Outcraft, a native no-design-skill control, and a relevant competitor. Use Anthropic for visual identity, Impeccable or Hallmark for redesign, and Emil's animation skill for motion. Inspect any competitor tooling before use and give each condition access to the same tools it is authorized to use. Record deviations.
-2. Use at least three fresh sessions per condition and case for a comparative run. Randomize execution order. Hold the model, reasoning settings, harness, prompt, starting files, available tools, time limit, and assets constant. Repeat across cases and models before generalizing. Preserve failures and timeouts in the denominator.
-3. In explicit trials, use the host's skill invocation or identical brief prefixes pointing to the corresponding skill. Use a native prompt without that prefix for the control. For automatic trials, use the bare prompt with the target skill discoverable. Repeat automatic trials with a competing skill also installed. Include a backend-only prompt as a negative control. Count observed instruction reads or host activation events. A plausible answer without a trace is unverified activation.
-4. For the role-framing experiment, compare an unchanged Outcraft copy with a copy that adds only “Approach this as a lead web design engineer accountable for the rendered result.” Keep the same name and description and run this in explicit mode. Compare scores and input tokens before retaining any framing.
-5. Capture the same states and viewport sizes. Assign anonymous IDs before review. Give reviewers the brief, images, and objective evidence with condition names removed. Save ratings before decoding. Use independent reviewers for consequential comparisons and report disagreement.
+1. Freeze briefs, acceptance criteria, inputs, and package revisions. Select competitors by their documented scope. Cover [Anthropic](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Impeccable](https://github.com/pbakaus/impeccable), [Hallmark](https://github.com/Nutlope/hallmark), [Taste](https://github.com/Leonxlnx/taste-skill), and [Emil](https://github.com/emilkowalski/skills) across suitable cases. Include a native arm on every case. Inspect competitor tooling and record which package features the host can exercise.
+2. Use at least three fresh sessions per cell for an exploratory comparison. Increase repetitions for claims that depend on small differences. Randomize within repetition blocks. Hold model, reasoning effort, host version, prompt, project files, operating system, tool availability, data, browser, and time limit constant within each comparison. Record contention and keep timeouts and failures in the denominator.
+3. Separate bare, explicit, and competing-skill scenarios. Use the [activation prompts](activation/prompts.json) for natural phrases, source-only work, and unrelated controls. Count confirmed entrypoint reads or explicit host activation. Report reference-only evidence separately. A good answer alone cannot establish what was loaded.
+4. Change only one instruction per ablation. Keep the package name and description identical and use explicit invocation. If a reference still teaches the same idea, the result measures the instruction’s position or repetition. Treat a variant chosen after seeing scores as a new hypothesis and reserve fresh briefs for it.
+5. Give reviewers anonymous artifacts, the same brief, and the case criteria. Freeze ratings before decoding. Use independent human reviewers where available. Record a reviewer’s role or the model, host, reasoning, prompt and views. Report disagreements and missing evidence.
 
-For a controlled Codex run, use a temporary project with exactly the comparison's project-local skill directories, a fresh `codex exec --json --ephemeral` session, and pinned `--model`, reasoning effort, sandbox, and timeout. Compare the discovered host skills across conditions and record any defaults that cannot be isolated. Use a workspace-write sandbox for builds and read-only for the audit. A comparison wrapper can enforce a wall-clock limit without altering the prompt.
+### Codex runner
+
+Run `node evals/run-codex.mjs PLAN.json NEW_OUTPUT_DIR` from the checkout. Place its output in a new scratch directory outside the checkout. Use the installed directory name for each package. The runner records package and fixture hashes. This example resolves skill paths relative to the plan file.
+
+```json
+{
+  "model": "YOUR_PINNED_MODEL",
+  "effort": "low",
+  "repeats": 3,
+  "timeoutSeconds": 180,
+  "seed": 601,
+  "conditions": {
+    "native": { "skills": [] },
+    "outcraft": {
+      "skills": [{ "path": "skills/outcraft-design", "revision": "YOUR_PINNED_REVISION" }]
+    }
+  },
+  "trials": [
+    { "case": "redesign", "conditions": ["native"] },
+    { "case": "redesign", "conditions": ["outcraft"], "invoke": "outcraft-design" },
+    { "activation": "source-keyboard", "conditions": ["outcraft"] },
+    { "activation": "api-control", "conditions": ["outcraft"] }
+  ]
+}
+```
+
+Set an optional `builderNote` in the plan for a shared execution constraint, such as assigning rendering to the evaluator. The runner appends it to build and explicit review briefs and leaves activation prompts untouched. Treat a changed note as a distinct execution profile.
+
+The runner calls an authenticated Codex CLI with ephemeral sessions, project-local packages, and a read-only audit or workspace-write build sandbox. Use a clean host and inspect global skills and tools that remain discoverable. The read heuristic can miss native events and wrapper scripts. Inspect ambiguous traces. Keep raw logs private when they contain paths or data outside the fixture.
+
+### Claude Code replay
+
+Install packages in each scratch project's `.claude/skills` folder. Run a fresh authenticated `claude -p --output-format stream-json --verbose --model MODEL --effort EFFORT` session with appropriate project permissions. Use the host’s named-skill invocation in explicit trials and verify the `Skill` event or a content read. Match tool and network boundaries within each host. Keep provider, tool, and hook differences visible in the evidence. [Claude Code headless reference](https://code.claude.com/docs/en/headless)
 
 ## Judge and record
 
-Use separate 1–5 ratings for visual craft, subject-specific originality, and brief adherence. A **1** is a material miss, **3** is sound work with observable gaps, and **5** is exceptional for the brief and has no material issue on that axis. Explain each rating using viewport and element evidence. Keep functionality and accessibility as separate pass, fail, or unverified checks. Report runtime failures even when the visual score is high.
+Use the [review worksheet](JUDGE.md) for blind scoring. Use separate 1–5 ratings for visual craft, subject-specific originality, and brief adherence. A **1** is a material miss, **3** is sound work with observable gaps, and **5** is exceptional for the brief and has no material issue on that axis. Explain ratings using viewport and element evidence. Penalize originality when choices feel interchangeable for this audience and task. For fidelity, score match and responsive adaptation in place of originality. For motion, score continuity and response to input. For reviews and specs, score completeness, factual grounding, and actionability. Keep functionality and accessibility as separate pass, fail, or unverified checks. Report runtime failures even when the visual score is high.
 
-Record case, anonymous ID, pinned commit, invocation mode, model and reasoning settings, tool availability, time limit, elapsed time, input and output tokens, reference reads, run status, screenshots, checks, and reviewer notes. Codex JSONL reports token use in `turn.completed.usage`. Count reads from trace events without counting both start and completion events. Mark unavailable telemetry explicitly. Compare medians or paired outcomes and disclose sample sizes. Report wins and losses at the case level before making aggregate claims.
+Record case, anonymous ID, pinned commit, invocation mode, model and reasoning settings, tool availability, time limit, elapsed time, input and output tokens, reference reads, run status, screenshots, checks, and reviewer notes. Codex JSONL reports token use in `turn.completed.usage`. Count reads from trace events without counting both start and completion events. Mark unavailable telemetry explicitly. Compare matched medians or paired outcomes and disclose sample sizes. Show quality next to elapsed time, total input, cached input, and output tokens. Compare which arms achieve a stated quality or functional floor at lower cost. Keep cached input counts separate from billed dollars. Show failures, ties, losses, and inconclusive cases before making aggregate claims.

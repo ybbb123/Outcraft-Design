@@ -1,6 +1,6 @@
 ---
 name: outcraft-design
-description: Design, build, redesign, polish, or review websites and web app UI. Use for art direction, mockup-to-code, typography, UX copy, animation, design systems, and UI audits including source-only keyboard, accessibility, and mobile-layout reviews. Skip backend-only and non-visual work.
+description: Build, redesign, or critique website and web app UI, including a landing page, dashboard, or generic-looking design. Use for mockup-to-code, typography, motion, design systems, and read-only frontend audits from HTML, CSS, or components, including accessibility, keyboard, and mobile layout. Skip backend-only work.
 license: MIT
 metadata:
   version: "0.3.0"
@@ -27,12 +27,12 @@ Read the brief and project design conventions. Inspect the target surface and it
 
 ## Compose
 
-Decide what people should notice, understand, and do. For open briefs, derive the structure from the subject or task. Prove the main design decision on a representative slice with real content, then carry it through the quieter sections and states.
+For a new surface or substantial redesign, choose an organizing idea grounded in the subject and the audience’s task. Use it to decide what leads, how the rest is grouped, and how people move through it. Prove it on a representative slice with real content and carry it through secondary sections and states.
 
 ## Build
 
-Use the project's components, tokens, and integration points where they fit. Build the primary journey and reachable states with semantic controls and feedback tied to actual outcomes. Preserve required content, links, identifiers, and behavior when redesigning.
+Reuse project components and tokens where they fit. Build the primary journey and applicable loading, empty, error, and success states with semantic controls and truthful feedback. Preserve required content, routes, API calls and payloads, form behavior, stored data shapes, and integration hooks when redesigning.
 
 ## Verify
 
-Render when in scope. Inspect the result against the brief and any approved reference. At the affected widths, drive changed controls by keyboard and check visible focus, the result, and likely failure. Fix consequential defects, render again, and rerun the implicated checks. Report verified, failed, and material unverified requirements. Use static evidence when runtime access is unavailable or out of scope.
+When runtime is in scope, capture the rendered primary journey at representative phone and desktop widths and around affected breakpoints. Critique it against the brief or approved reference, fix the highest-impact mismatch, then recapture the same state and rerun affected checks. Drive changed controls with their intended input methods. If rendering is excluded or blocked, finish with the source, existing captures, and checks you can run. Report verified, failed, and material unverified requirements.

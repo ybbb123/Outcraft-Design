@@ -2,11 +2,11 @@
 
 ## Set up evidence
 
-Use the evidence authorized by the brief. Use an existing browser, preview, screenshots, or project tests as available. For comparison, match route, viewport, content, state, and input sequence. A screenshot establishes layout at the captured state. Source can establish a missing label or an overflow constraint. Actual focus, live feedback, and timing require runtime evidence.
+Use the evidence authorized by the brief. Start with the project’s preview and tests when present. Browser resize and input emulation, screenshots, computed styles, and a contrast sampler can help isolate a defect. Use a device for gesture or scroll behavior that emulation cannot establish. For comparison, match route, viewport, content, state, and input sequence. A screenshot establishes layout at the captured state. Source can establish a missing label or an overflow constraint. Actual focus, live feedback, and timing require runtime evidence.
 
 ## Capture a redesign baseline
 
-Before restructuring an existing surface, record the acceptance behavior it must retain. Capture approved content, links and deep links, form fields, resulting state, and integration contracts such as payloads, identifiers, and event hooks. Use safe representative data for the primary and most fragile reachable flow. Reuse the same assertions and inputs after the edit. Identify any integration inspected in source only.
+Before restructuring an existing surface, record the acceptance behavior it must retain. Record the routes, deep links, form submissions, API request and response shapes, stored records, stable identifiers, and event hooks the changed flow uses. Capture visible results as well as what the code sends or saves. Use safe representative data for the primary and most fragile reachable flow. Reuse the same assertions and inputs after the edit. Identify any integration inspected in source only.
 
 ## Critique the experience
 
@@ -22,9 +22,9 @@ Report functional failures and blocked access as defects. Explain visual judgmen
 
 Pick the checks that could fail because of the change, or all relevant families for a broad audit.
 
-- **Responsive.** Use the smallest practical supported width, a typical wider width, and both sides of a breakpoint implicated by the change. For an AA reflow check, test at the equivalent of 320 CSS px and account for the criterion's exceptions. Exercise long content, text enlargement, and the most space-hungry state. Check overflow, truncation, sticky regions, crops, and task order.
-- **Access.** Check keyboard order, visible and unobscured focus, accessible names and state, labels and error connections, color-independent meaning, contrast, and pointer targets. For a WCAG 2.2 AA review, use the actual criteria, including their exceptions. Common measurable checks include 4.5:1 for normal text, 3:1 for large text, 3:1 for applicable non-text boundaries/state cues, and the 24 CSS px target size criterion. Use automated findings with manual checks of the journey. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
-- **Behavior.** Use safe representative data to drive the primary action and the most significant failure or recovery. Check resulting state, focus, and feedback. Exercise reduced motion and interruption when motion is in scope.
+- **Responsive.** Use a representative phone and desktop width, the smallest supported width if narrower, and both sides of breakpoints that change the affected layout. For an AA reflow check, test at the equivalent of 320 CSS px and account for the criterion's exceptions. Exercise long content, text enlargement, and the most space-hungry state. Check overflow, truncation, sticky regions, crops, and task order.
+- **Access.** Check keyboard order, visible and unobscured focus, accessible names and state, labels and error connections, color-independent meaning, contrast, and pointer targets. For a WCAG 2.2 AA review, use the actual criteria, including their exceptions. Common measurable checks include 4.5:1 for normal text, 3:1 for large text (at least 24 CSS px regular or about 18.7 CSS px bold), 3:1 for applicable non-text control and state cues, and the 24 × 24 CSS px minimum pointer target criterion. Use automated findings with manual checks of the journey. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+- **Behavior.** Use safe representative data to drive the primary action and the most significant failure or recovery. Use real Tab navigation and the expected keys, mouse or trackpad activation, and taps or gestures where the action supports them. Check the resulting state, focus, and feedback. With reduced motion enabled, repeat the task and verify that the same information and actions are available. Interrupt the transition where it can be interrupted in use.
 - **Performance.** Inspect critical media and fonts, stable layout during loading, errors in the console or network, and responsiveness during interactions. Follow existing budgets. Use a trace or lab check where it can isolate a regression. Label measurement conditions and reserve field claims for real-user data. [Web Vitals](https://web.dev/articles/vitals)
 
 ## Close the loop

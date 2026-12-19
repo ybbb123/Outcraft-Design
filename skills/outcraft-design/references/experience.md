@@ -12,7 +12,7 @@ Lead with what this is and what the person can do. Keep the product's language a
 
 - Choose layout changes where content starts to collide, wrap poorly, or lose its task relationships. Test with long labels, realistic counts, and short or missing content. Include translated or right-to-left content when supported.
 - Keep source order meaningful as regions move visually. Preserve the order of the task in narrow layouts. Bring secondary tools into disclosure when space is constrained. Keep controls and their feedback reachable with touch, keyboard, and zoom. Hover can add detail to an action that is already discoverable.
-- For comparison tasks, preserve row and column meaning. Use aligned units and tabular figures when they improve scanning. If a table truly needs two dimensions, give it a contained, named scroll region with a discoverable overflow cue and keep row identity available. Use a summary view where the task calls for a quick read.
+- For comparison tasks, preserve row and column meaning. For columns of comparable numbers, align by place value using consistent units and precision. Use tabular figures when the font supports them. Preserve mixed precision when it carries meaning. If a table truly needs two dimensions, give it a contained, named scroll region with a discoverable overflow cue and keep row identity available. Use a summary view where the task calls for a quick read.
 - For a chart, define the question before selecting an encoding. Use common baselines for precise comparisons and make units, periods, and definitions explicit. Distinguish missing data from zero. Provide the conclusion and a text or tabular view of data when readers need values beyond the picture.
 - Use the simplest semantic control with the required behavior. For a custom widget, match its keyboard contract and accessible naming. On overlay entry, put focus where the next step is clear and return it to a sensible target on dismissal. Ensure sticky regions and virtual keyboards leave the focused control visible.
 
@@ -22,7 +22,7 @@ Identify which states the change can actually reach. For each, decide what the u
 
 | State | Design consequence |
 | --- | --- |
-| Pending | Acknowledge the action immediately, keep the layout stable, and make duplicate submission safely repeatable or temporarily unavailable. |
+| Loading or pending | Acknowledge the action immediately, keep the layout stable, and make duplicate submission safely repeatable or temporarily unavailable. |
 | Empty | Explain whether this is first use, a legitimate zero, or no match for the current filter. Offer the relevant next action. |
 | Partial or stale | Keep usable data visible, identify the affected region and its status, and expose a way to refresh or resume when applicable. |
 | Error | Describe the problem in task terms, preserve recoverable input, and offer a retry or correction near the failure. |
