@@ -8,9 +8,9 @@ Start with the rendered symptom and change the relationship causing it. Compare 
 | Groups feel arbitrary | Map the layout's shared edges and text baselines. Tighten gaps within a group, separate unrelated groups, and align parallel controls. Let repeated spacing communicate repeated relationships. |
 | Every region looks the same | Match form to content. Use a sequence for steps, a table for comparisons, and a continuous text flow for an argument. Reserve strong containers and elevation for genuine boundaries or interaction. |
 | The page feels empty or crowded | Identify whether the mismatch comes from sparse content, large repeated wrappers, or weak grouping. Choose density from reading distance, frequency, and comparison needs. Give a high-density surface stable alignment and quiet secondary detail. |
-| The headline looks wrong at one width | Read the line breaks for meaning. Tune measure, optical size, line height, and weight using actual text. Use controlled breakpoints or fluid sizing when each intermediate width holds up. Keep essential labels intact under text zoom and font fallback. |
+| The headline looks wrong at one width | Read the line breaks for meaning. Tune measure and scale on actual text. Correct a stranded word by adjusting the heading width, type, or approved copy. Keep localized reflow possible. Use controlled breakpoints or fluid sizing when each intermediate width holds up. Keep essential labels intact under text zoom and font fallback. |
 | Color looks muddy or arbitrary | Check actual foreground and background pairs, including media, overlays, focus, and state. Use meaningful emphasis and surface roles. Keep brand color where it carries identity. Check that status reads through a second cue. |
-| Controls feel slightly off | Compare adjacent controls at the same state. Check perceived centering, icon weight, text baselines, clickable area, and what the cursor, focus, and pressed states communicate. |
+| Controls feel slightly off | Compare adjacent controls in their resting and active states. Align apparent icon weight and baselines. Keep the hit area steady. When translated controls wrap, let the group stack or reflow while keeping labels and actions intact. |
 
 ## Set the visual relationships
 
@@ -25,6 +25,6 @@ Plan the image slot at narrow and wide layouts before sourcing the image or spec
 
 Load the font styles the work uses and choose a fallback that keeps layout stable. Check a slow or unavailable font when it changes the composition.
 
-In a nutrition comparison, hold units and decimal precision constant, align comparable figures by place value, and give the row labels enough room to wrap without drifting into adjacent values. In a photo essay, a caption may feel cramped because it competes with the image edge. Move it to a stable alignment and test its reading order at the phone crop before increasing the page gutters.
+In a dense form or dashboard, reserve a stable location for changing messages, align parallel values and controls, and check the longest label beside the largest realistic value. In a photo essay, test the caption against the phone crop before changing page-wide spacing.
 
 Finish with the largest mismatch corrected. Verify the revised hierarchy in the next section or state as well as the strongest view.

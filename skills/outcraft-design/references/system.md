@@ -13,7 +13,7 @@ Read the project's design documentation, theme definitions, shared components, a
 
 ## Capture the minimum useful memory
 
-When asked to document or extract a system, update the project's established design source. Record the product premise, role and usage of tokens, patterns the code already demonstrates, and the scope of deliberate exceptions. Reference actual source files or frames. Name which decisions are implemented and which still need work. Use a compact `DESIGN.md` only if the project needs a new human-readable design source and lacks a convention for it.
+When project rules need updating, use the established design source. Capture a durable user correction there when it changes a reusable rule. Scope screen-specific exceptions to the screen and point to the shared rule. Keep a single authority for each decision. Record the product premise, role and usage of tokens, patterns the code already demonstrates, and the scope of deliberate exceptions. Reference actual source files or frames. Name which decisions are implemented and which still need work. Use a compact `DESIGN.md` only if the project needs a new human-readable design source and lacks a convention for it.
 
 When translating a supplied design system, map source roles and components to local names. Resolve missing variants with the closest implemented behavior, test them in context, and record the exceptions that downstream work will encounter. Use the output schema or token format the project or user requires.
 

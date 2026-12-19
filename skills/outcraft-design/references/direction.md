@@ -6,7 +6,7 @@ Write a private one-sentence premise before committing to a substantial visual d
 
 For an open brief, gather a few concrete ingredients from the supplied material. Look for an object people handle, an action they repeat, evidence that earns trust, or a physical pattern in the subject. With a sparse brief, infer a plausible audience and task and avoid inventing product facts.
 
-Explore by changing what the design organizes around. Sketch two structurally different first views and one ordinary next state for each. Use supplied facts, representative copy lengths, and the actual primary action. Even a sparse brief can yield a different first view when organized around a decision, a physical object, or a sequence of actions. If the options share the same reading order and interaction, change the structure before changing color or type. Choose the one that best serves the brief and survives ordinary content.
+Explore by changing what the design organizes around. When the direction is genuinely open, compare structurally different first views and carry the strongest ideas into an ordinary next state. Use supplied facts, representative copy lengths, and the actual primary action. Even a sparse brief can yield a different first view when organized around a decision, a physical object, or a sequence of actions. If the options share the same reading order and interaction, change the structure before changing color or type. Choose the one that best serves the brief and survives ordinary content.
 
 ## Test for specificity
 
@@ -37,8 +37,10 @@ Hybrid pages can change priorities by region. Name the job of each region before
 - Brief each major asset with its job, subject, and relationship to the type. Use [responsive crop planning](visual-craft.md#compose-with-real-material) before defining image dimensions. Photography can establish a real place or product. Illustration can show a process or express a tone. Diagrams should explain a relationship. Use an icon family with a consistent visual weight for known actions and pair an unfamiliar symbol with a label. Check source rights and supply an honest replacement point when material is missing.
 - In a redesign, identify which changes are visual, which reshape the journey, and which alter product behavior. Keep visual exploration within that scope.
 
-## Translate a reference
+## Research for a decision
 
-For inspiration, extract relationships such as scale contrast, grid, cadence, or image treatment, then derive an original composition from the brief. Treat an approved screenshot or mockup as a target. Record outer gutters, alignment anchors, type baselines, line breaks, media crop, and control positions. Compare side by side with equivalent viewport, content, font state, and UI state. Correct structure before finish. For video, mark the trigger, key frames, and end state, then compare the same interaction at ordinary speed. Infer unseen widths and states and test them with the real journey. Explain material deviations.
+Use supplied references first. When research would change a decision, look for a direct peer that clarifies the task and a reference from another medium that demonstrates composition, pacing, or material. Record the relationship worth borrowing and adapt it to the brief. For inspiration, extract relationships and make an original composition. For an approved target, use [Fidelity](fidelity.md).
 
-Finish when the focal point and page sequence are legible at the relevant widths, the key asset and copy decisions are grounded in available material, and the same premise explains both the strongest and quieter sections.
+Build identity from recurring decisions in type, image treatment, language, and layout. Give secondary sections a role in the story. Test whether the premise still holds on an ordinary content section or a recovery state.
+
+For a spatial experience, prototype the interaction that depends on depth. Decide what the camera and input reveal, how users recover orientation, and what a usable static or low-motion path needs. Confirm the main task on touch and on a representative device before committing to a full scene.

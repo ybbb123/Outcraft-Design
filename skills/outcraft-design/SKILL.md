@@ -3,7 +3,7 @@ name: outcraft-design
 description: Build, redesign, or critique website and web app UI, including a landing page, dashboard, or generic-looking design. Use for mockup-to-code, typography, motion, design systems, and read-only frontend audits from HTML, CSS, or components, including accessibility, keyboard, and mobile layout. Skip backend-only work.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Outcraft Design
@@ -12,9 +12,10 @@ Let the brief set the visual ambition. Keep the task usable, the content truthfu
 
 ## Route
 
-Builds and fixes deliver working changes. Design-only work delivers the requested concept, mockup, or spec. Audits and critiques deliver read-only findings unless edits are requested. For a local edit, inherit the visual language of the component and its neighbors. When multiple skills apply, let one lead the deliverable and consult others for distinct specialist work. Read only the sections needed for the next decision.
+For a localized change, inspect the component and its nearest peer, inherit their visual language, make the edit, and check the affected state and its nearest regression risk. Open a reference when it can change a decision. Use the full workflow for changes across screens, shared rules, or critical interactions. Deliver the requested concept or working change. Keep audits read-only unless edits are requested. When skills overlap, use one lead workflow and bring in specialists for distinct decisions.
 
-- [Direction](references/direction.md) for new identities, substantial redesigns, and art direction. [Translate the reference](references/direction.md#translate-a-reference) when implementing approved media or mockups.
+- [Direction](references/direction.md) for new identities, substantial redesigns, and art direction.
+- [Fidelity](references/fidelity.md) when matching an approved image, mockup, or recording.
 - [Visual craft](references/visual-craft.md) when composing or diagnosing type, layout, color, depth, or density.
 - [Experience](references/experience.md) for journeys, interface copy, responsive behavior, data views, forms, or changing states.
 - [Motion](references/motion.md) when designing or diagnosing transitions, gestures, scroll effects, or animated feedback.
@@ -27,7 +28,7 @@ Read the brief and project design conventions. Inspect the target surface and it
 
 ## Compose
 
-For a new surface or substantial redesign, choose an organizing idea grounded in the subject and the audience’s task. Use it to decide what leads, how the rest is grouped, and how people move through it. Prove it on a representative slice with real content and carry it through secondary sections and states.
+For a new surface or substantial redesign, choose an organizing idea grounded in the subject and the audience’s task. Use it to decide what leads, how the rest is grouped, and how people move through it. Prove it with real content and a meaningful state change. Carry it through secondary sections and states.
 
 ## Build
 
@@ -35,4 +36,4 @@ Reuse project components and tokens where they fit. Build the primary journey an
 
 ## Verify
 
-When runtime is in scope, capture the rendered primary journey at representative phone and desktop widths and around affected breakpoints. Critique it against the brief or approved reference, fix the highest-impact mismatch, then recapture the same state and rerun affected checks. Drive changed controls with their intended input methods. If rendering is excluded or blocked, finish with the source, existing captures, and checks you can run. Report verified, failed, and material unverified requirements.
+Reuse the available preview. At affected states and widths, inspect the render and drive changes with their intended inputs. Fix material mismatches, then recheck the same state and affected behavior. If preview stays blocked, finish with source, existing captures, and runnable checks. Report passes, failures, and material unknowns.

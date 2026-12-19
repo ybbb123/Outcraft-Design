@@ -51,10 +51,6 @@ async function capture(page, name) {
   }
 }
 
-async function focusMoved(page, target) {
-  assert.equal(await page.locator(":focus").getAttribute("id"), target);
-}
-
 const breakpoints = (process.env.CHECK_BREAKPOINTS ?? "").split(",").filter(Boolean).map(Number);
 if (breakpoints.some(width => !Number.isInteger(width) || width < 2)) {
   await browser.close();
@@ -193,7 +189,8 @@ try {
       await check("Escape dismisses and restores focus with " + reducedMotion, async () => {
         await studio.press("Escape");
         assert.equal(await toggle.getAttribute("aria-expanded"), "false");
-        assert(await toggle.evaluate(button => button === document.activeElement));
+        await page.getByRole("region", { name: "Account options" }).waitFor({ state: "hidden" });
+        await page.locator(":focus").and(toggle).waitFor();
       });
       if (reducedMotion === "reduce") {
         await check("Reduced motion avoids the large entrance sweep", async () => {
@@ -275,10 +272,25 @@ try {
     await check("Membership input has a persistent label", async () => {
       assert(await page.locator("input[name=reader]").evaluate(input => input.labels?.length), "Persistent label missing");
     });
-    await check("Browser default outline is not suppressed on keyboard focus", async () => {
+    await check("Fixture input exposes a visible native outline on keyboard focus", async () => {
       await page.keyboard.press("Tab");
-      assert(await page.locator(":focus").evaluate(element => getComputedStyle(element).outlineStyle !== "none"), "No outline in this fixture");
+      const focused = page.locator('input[name=reader]').and(page.locator(":focus-visible"));
+      await focused.waitFor();
+      assert(await focused.evaluate(element => {
+        const style = getComputedStyle(element);
+        const canvas = document.createElement("canvas");
+        const context = canvas.getContext("2d");
+        context.fillStyle = style.outlineColor;
+        context.fillRect(0, 0, 1, 1);
+        const alpha = context.getImageData(0, 0, 1, 1).data[3];
+        const rect = element.getBoundingClientRect();
+        return !["none", "hidden"].includes(style.outlineStyle) &&
+          parseFloat(style.outlineWidth) > 0 && alpha > 0 && Number(style.opacity) > 0 &&
+          rect.width > 0 && rect.height > 0 && rect.right > 0 && rect.bottom > 0 &&
+          rect.left < innerWidth && rect.top < innerHeight;
+      }), "No painted native outline in this fixture");
     });
+    results.push({ name: "Inspect actual focus contrast and occlusion in keyboard traversal", status: "manual" });
     await check("Success is backed by a submission", async () => {
       const outbound = [];
       page.on("request", request => outbound.push(request.url()));

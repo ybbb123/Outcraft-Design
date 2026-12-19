@@ -74,7 +74,7 @@ Run `node evals/run-codex.mjs PLAN.json NEW_OUTPUT_DIR` from the checkout. Place
 
 Set an optional `builderNote` in the plan for a shared execution constraint, such as assigning rendering to the evaluator. The runner appends it to build and explicit review briefs and leaves activation prompts untouched. Treat a changed note as a distinct execution profile.
 
-The runner calls an authenticated Codex CLI with ephemeral sessions, project-local packages, and a read-only audit or workspace-write build sandbox. Use a clean host and inspect global skills and tools that remain discoverable. The read heuristic can miss native events and wrapper scripts. Inspect ambiguous traces. Keep raw logs private when they contain paths or data outside the fixture.
+The runner calls an authenticated Codex CLI with ephemeral sessions, project-local packages, and a read-only audit or workspace-write build sandbox. Use a clean host and inspect global skills and tools that remain discoverable. The runner reports observed shell reads separately from host selection and instruction use. Selection and use are unknown unless separately established. Invocation requests and model self-reports supply neither measurement. The detector accepts direct content readers with captured output and can miss indirect reads or native injection. Inspect ambiguous traces and keep older reports tied to their original detector. Keep raw logs private when they contain paths or data outside the fixture.
 
 ### Claude Code replay
 

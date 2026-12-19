@@ -158,7 +158,8 @@ async function run(cell, index) {
     condition: cell.condition, repetition: cell.repetition, explicit: cell.invoke, sandbox,
     status: timedOut ? "timeout" : code === 0 && completed ? "completed" : "failed",
     code, signal, spawnError, elapsedSeconds: Number(elapsedSeconds.toFixed(3)),
-    usage: completed?.usage ?? null, skillReads: skillReads(events, installed),
+    usage: completed?.usage ?? null,
+    hostSelection: null, skillReads: skillReads(events, installed, workspace), instructionUse: null,
     fixtureSha256: await fingerprint(source), workspaceUnchanged: after ? before === after : null,
   };
   await writeFile(join(dir, "run.json"), JSON.stringify(result, null, 2));
